@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults",
-  "description": "A simultaneous EEG and functional near-infrared spectroscopy (fNIRS) dataset recorded from 16 healthy adults (aged 21-37) performing a visual cognitive motivation task. fNIRS was acquired with a Hitachi ETG-7100 at 10 Hz and is provided as oxygenated and deoxygenated haemoglobin concentration changes converted to BIDS-NIRS (SNIRF), together with the EEG recordings. The data support research on brain activity underlying motivation, relevant to educational psychology.",
-  "methods_description": "fNIRS data were measured with a Hitachi ETG-7100 at 10 Hz (wavelengths 695 and 830 nm) with simultaneous EEG during a cognitive motivation task with visual stimuli. Hitachi ETG csv exports of HbO and HbR concentration changes were converted unchanged to SNIRF, with event markers converted to stimulus groups.",
+  "description": "A simultaneous EEG and functional near-infrared spectroscopy (fNIRS) dataset recorded from 16 healthy adults (ages 21-37) during a visual cognitive motivation task. The fNIRS data were acquired with a Hitachi ETG-7100 at 10 Hz and are provided as oxygenated and deoxygenated haemoglobin concentration changes converted to BIDS-NIRS (SNIRF), together with EEG recordings from the same release. The dataset supports investigation of brain activity related to motivation in educational psychology contexts.",
+  "methods_description": "Simultaneous EEG and fNIRS were recorded with a Hitachi ETG-7100 (10 Hz; wavelengths 695 and 830 nm) while 16 healthy adults performed a cognitive motivation task with visual stimuli. Hitachi csv exports of HbO/HbR were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,10 +33,12 @@
       "term": "fNIRS"
     },
     {
-      "term": "motivation"
+      "term": "simultaneous EEG-fNIRS"
     },
     {
-      "term": "simultaneous EEG-fNIRS"
+      "term": "Motivation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009042"
     },
     {
       "term": "hemoglobin concentration"
@@ -86,6 +88,7 @@
   ],
   "formats": [
     ".edf",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -95,5 +98,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1b240c794bf5b8383c22b0b3f7cce72afeb53bfc17a7598fec7ac9e1d1a136f5"
+  "source_hash": "ae1196dcbd2b1ba0fd44ef607aa3f8a8b5fe2bbdb34c120bdeaa15a383bf8017"
 }
