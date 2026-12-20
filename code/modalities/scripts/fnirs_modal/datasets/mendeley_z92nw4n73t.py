@@ -32,7 +32,7 @@ def ced_labels(path):
 
 
 def xls_map(path):
-    sys.path.insert(0, '/work/pt')
+    sys.path.insert(0, 'DATA_ROOT')
     import xlrd
     sh = xlrd.open_workbook(path).sheet_by_index(0)
     rows = [(str(sh.cell_value(r, 0)).strip(), str(sh.cell_value(r, 1)).strip()) for r in range(1, sh.nrows)]

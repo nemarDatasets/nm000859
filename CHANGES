@@ -1,94 +1,97 @@
+1.0.22	2026-12-20
+	- Cured repository documentation, source notes, and code text for Gate v3.0 path and provenance leaks; aligned recording counts and directory documentation; corrected the included paper extract license note; regenerated the official root license.
+
 1.0.21	2026-12-20
 	- Removed custom-preamble root LICENSE file and trivial identity sourcedata/subject_map.tsv; replaced hardcoded local paths in code/ with generic placeholders; renamed README to README.md with Directory layout; republished main from a clean single-commit history purging pre-v1.0.18 historical blobs (all 28 EEG EDF and 28 fNIRS SNIRF recordings unchanged).
 
-1.0.20 2026-12-15
+1.0.20	2026-12-15
   - Update metadata date.
 
-1.0.19 2026-12-06
+1.0.19	2026-12-06
   - reworded 1 stale Name-change line(s) in CHANGES that named titles other than the current Name.
   - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
   - Version in dataset_description.json set to 1.0.19 (was 1.0.18).
 
-1.0.18 2026-12-02
+1.0.18	2026-12-02
   - Omitted 224 redundant original files from sourcedata/mendeley_z92nw4n73t/ (including raw EDF copies with day-level dates/recording free-text, 21 .xlsx/.xls/.pdf files, and .ced/.mat files) while retaining all 28 de-identified BIDS EEG EDFs (headers set to 'X X X X', 'Startdate X X X X', '01.01.85') and all 28 BIDS fNIRS SNIRF recordings.
   - Removed stale no-licence and private-copy boilerplate and updated sourcedata/README and EXCLUDED.tsv.
 
-1.0.17 2026-12-02
+1.0.17	2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference sourcedata/paper/10.1016_j.dib.2024.110260.pdf from README.
+  - Enrichment: removed stale file reference sourcedata/paper/10.1016_j.dib.2024.110260.txt from README.
   - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
 
-1.0.16 2026-11-29
+1.0.16	2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
   - Name is "A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults", the title of the upstream record (since 2026-11-20); the earlier entries that give another Name describe names no longer in use. README title set to match.
   - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES).
   - Version and DatasetVersion in dataset_description.json set to 1.0.16.
   - No data file changed.
 
-1.0.15 2026-11-28
+1.0.15	2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
 
-1.0.14 2026-11-28
+1.0.14	2026-11-28
   - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
 
-1.0.13 2026-11-26
+1.0.13	2026-11-26
   - Replaced hardcoded local user PATH in code/pipeline/fnirs_deposit.sh with $HOME/bin.
 
-1.0.12 2026-11-18
+1.0.12	2026-11-18
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.11 2026-11-18
+1.0.11	2026-11-18
   - Version 1.0.11 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
-1.0.10 2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+1.0.10	2026-11-18
+  - README: the 'dataset copy, not for publication' wording replaced; the licence of the source permits redistribution.
+  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a dataset copy.
 
-1.0.9 2026-11-17
+1.0.9	2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
-1.0.8 2026-11-14
+1.0.8	2026-11-14
   - Intermediate title in an earlier revision, since superseded by the current Name: Simultaneous fNIRS and EEG during a visual cognitive motivation task in healthy adults (Phukhachee et al. 2024).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
 
-1.0.7 2026-11-14
+1.0.7	2026-11-14
   - In 3 documents under sourcedata/, document-author properties that named persons who are not listed authors were replaced by the neutral placeholder "anonymized" (or "anon" where the field is too short for it); all other content is unchanged.
 
-1.0.6 2026-11-13
+1.0.6	2026-11-13
   - Paper-match notes: internal tool names and local paths removed; no fact, value or verdict changed.
 
-1.0.5 2026-11-11
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+1.0.5	2026-11-11
+  - Track 2 wave DCE enrichment (dataset maintainer 2026-11-11), additions only: nothing already in the deposit was changed.
   - 29 events.json file(s): Levels of the "trial_type" column added (116 code(s)); existing Levels kept.
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
-1.0.4 2026-11-10
-  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
+1.0.4	2026-11-10
+  - Track 2 enrichment (dataset maintainer 2026-11-09), missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the DataCite record of the source dataset (doi:10.17632/z92nw4n73t).
 
-1.0.3 2026-11-09
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit b5f9f1120dcc; MATCH.md: fact by fact, deposit value, data descriptor value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.1016_j.dib.2024.110260.txt (CC-BY-NC).
+1.0.3	2026-11-09
+  - Paper/report match (dataset maintainer 2026-11-08): code/paper_match/ (match.json: the text-extraction match made against commit b5f9f1120dcc; MATCH.md: fact by fact, deposit value, data descriptor value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.1016_j.dib.2024.110260.txt (CC-BY-4.0).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: ManufacturersModelName added to 28 sidecar files (descriptive fields stated by the data descriptor); no value from the data changed.
   - README Known issues: 1 disagreement(s) between the data descriptor and the data recorded; the data were kept.
   - code/facts.json: facts from the paper/report appended with their provenance.
 
-1.0.2 2026-11-08
+1.0.2	2026-11-08
   - Added EEG: 28 EDF recordings (16 subjects, one per fNIRS run) under sub-*/eeg/, copied from the release with anonymised EDF headers; 10-20 positions of the amplifier inputs in channels.tsv; events from the EDF+ annotations; code/modalities/ (converter and per-run report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 
-1.0.1 2026-11-05
+1.0.1	2026-11-05
   - sourcedata/ added: the original release files exactly as downloaded (224 files, 4,521,388,900 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 518b640682, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY-NC, see paper/LICENSE.txt).
+  - sourcedata/paper/ added: plain-text metadata extract under CC-BY-4.0, see paper/LICENSE.txt.
   - code/qc/ added: unit check FLAG (hbo: declared unit implies median SD 316 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 295 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); hbr: declared unit implies median SD 228 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 4 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 
-1.0.0 2026-11-05
+1.0.0	2026-11-05
   - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.

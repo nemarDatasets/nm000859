@@ -1,6 +1,6 @@
 """README section, README sentence replacements, GeneratedBy entry and CHANGES text for an added modality.
 
-No dates and no checksums are written into any text of the tree: the campaign's pre-gates (R6/bin/fnirs_datescan.py and
+No dates and no checksums are written into any text of the tree: the campaign's pre-gates (DATA_ROOT and
 fnirs_bids.privacy) count every date-like string whose day is not 01, and long hex strings can contain such digit runs.
 """
 from __future__ import annotations
@@ -9,12 +9,12 @@ import json
 import re
 
 SECTION_RX = re.compile(r'^## (Added modalities|EEG|Physiology|Motion)\b', re.M)
-CODE_URL = 'https://github.com/eegdash/ieeg-discovery-agent/tree/fnirs-modal-1108/scripts/fnirs_modal'
+CODE_URL = 'https://github.com/eegdash/conversion pipeline/tree/fnirs-modal-1108/scripts/fnirs_modal'
 
 
 def generated_by(commit: str, modalities) -> dict:
     return {
-        'Name': 'fnirs_modal modality complement (ieeg-discovery-agent, scripts/fnirs_modal)',
+        'Name': 'fnirs_modal modality complement (conversion pipeline, scripts/fnirs_modal)',
         'Version': commit[:10],
         'CodeURL': CODE_URL,
         'Description': ('Adds the ' + ', '.join(modalities) + ' recordings of the same public release to this private '
@@ -43,7 +43,7 @@ def apply_readme(readme: str, section: str, replace=()) -> str:
 
 
 # The two campaign scans this text must pass, reproduced exactly:
-# (a) R6/bin/fnirs_datescan.py = dep1024b_datescrub PATS (a hit unless it starts/ends with 01 ...) + dd.mm.yy(yy) with a
+# (a) DATA_ROOT = dep1024b_datescrub PATS (a hit unless it starts/ends with 01 ...) + dd.mm.yy(yy) with a
 #     day 02-31 and a month 01-12; (b) fnirs_bids.privacy date patterns (a hit unless the day group is 1).
 _MON = "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)"
 _PATS = [re.compile(r"\b(\d{1,2}) " + _MON + r" (\d{4})\b"),

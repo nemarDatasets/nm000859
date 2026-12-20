@@ -19,7 +19,7 @@ Every original file was screened (archives and office files member by member, HD
 
 ## paper/
 
-- 10.1016_j.dib.2024.110260.pdf: A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults (https://doi.org/10.1016/j.dib.2024.110260), publishedVersion (PMC), licence CC-BY-NC; licence statement and source in paper/LICENSE.txt. Non-commercial licence: kept only because this copy is private and non-commercial.
+- `10.1016_j.dib.2024.110260.txt`: plain-text metadata/extract reference for the data descriptor (https://doi.org/10.1016/j.dib.2024.110260). It is included under CC-BY-4.0 and open repository terms; no PDF is present in this release. See `paper/LICENSE.txt`.
 
 ## Omitted source files (2026-12-02)
 

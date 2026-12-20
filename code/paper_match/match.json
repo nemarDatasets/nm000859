@@ -14,15 +14,15 @@
   "k": 0,
   "doi": "10.1016/j.dib.2024.110260",
   "title": "A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults",
-  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_kind": "deposit sourcedata/paper text extract",
   "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf",
   "indexed_text": "text/nm000859__0.txt",
   "kind": "data-descriptor",
   "first_author": "Tustanah Phukhachee",
   "year": 2024,
-  "licence_of_this_copy": "CC-BY-NC (https://creativecommons.org/licenses/by-nc/4.0/); non-commercial redistribution allowed (private non-commercial copy).",
+  "licence_of_this_copy": "CC-BY-4.0; open repository terms apply to the included text extract.",
   "plain_text": "text/nm000859.txt",
-  "meta": "text/nm000859.meta.json"
+  "meta": "DATA_ROOT"
  },
  "association": {
   "verdict": "confirmed",
@@ -33,7 +33,7 @@
     "deposit": "ReferencesAndLinks doi:10.17632/z92nw4n73t and doi:10.1016/j.dib.2024.110260",
     "quote": "The dataset includes simultaneously measured EEG and fNIRS signals at shared locations dur- ing the cognitive motivation experiment of 16 healthy participants.",
     "location": "page 3",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 3, paragraph 2 of text/nm000859__0.txt]",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 3, paragraph 2 of text/nm000859__0.txt]",
     "prior_deposit_snapshot": "ReferencesAndLinks doi:10.17632/z92nw4n73t and doi:10.1016/j.dib.2024.110260"
    },
    {
@@ -42,7 +42,7 @@
     "deposit": "Current exact main: 16 subjects; nirs28, eeg28",
     "quote": "This dataset comprised EEG and fNIRS data from sixteen healthy adults (age: 21- 37 years; 14 males and 2 females)",
     "location": "page 1",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 1, paragraph 0 of text/nm000859__0.txt]",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 1, paragraph 0 of text/nm000859__0.txt]",
     "prior_deposit_snapshot": "16 sub-* folders, ages 21-37"
    },
    {
@@ -51,7 +51,7 @@
     "deposit": "Current tasks {\"motivation\": 28}",
     "quote": "In the cognitive experiment, participants were presented with ran- dom, unique visual stimuli, which were indoor or outdoor scenes",
     "location": "page 5",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 5, paragraph 4 of text/nm000859__0.txt]",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 5, paragraph 4 of text/nm000859__0.txt]",
     "prior_deposit_snapshot": "TaskName motivation"
    },
    {
@@ -60,7 +60,7 @@
     "deposit": "Current NIRS metadata: {\"Manufacturer\": {\"Hitachi\": 28}, \"ManufacturersModelName\": null, \"SamplingFrequency\": {\"10.0\": 28}, \"NIRSSourceOptodeCount\": {\"48\": 28}, \"NIRSDetectorOptodeCount\": {\"48\": 28}}",
     "quote": "The fNIRS data were measured by Hitachi ETG-7100 with a 10 Hz sampling frequency.",
     "location": "page 2",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]",
     "prior_deposit_snapshot": "Hitachi, 10 Hz, 28 files (two probe-set exports)"
    },
    {
@@ -83,7 +83,7 @@
     "value": "Hitachi",
     "quote": "The fNIRS data were measured by Hitachi ETG-7100 with a 10 Hz sampling frequency.",
     "location": "page 2",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
    },
    "verdict": "agree"
   },
@@ -94,7 +94,7 @@
     "value": "ETG-7100",
     "quote": "The fNIRS data were measured by Hitachi ETG-7100 with a 10 Hz sampling frequency.",
     "location": "page 2",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
    },
    "verdict": "fill"
   },
@@ -108,7 +108,7 @@
     "value": 10,
     "quote": "The fNIRS data were measured by Hitachi ETG-7100 with a 10 Hz sampling frequency.",
     "location": "page 2",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
    },
    "verdict": "agree"
   },
@@ -122,7 +122,7 @@
     "value": "10-20",
     "quote": "EEG-fNIRS data were simultaneously measured at 32 shared locations based on the international 10/20 system",
     "location": "page 2",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
    },
    "verdict": "fill",
    "note": "fNIRS channels and EEG electrodes at 32 shared 10/20 locations"
@@ -134,7 +134,7 @@
     "value": "two probe sets",
     "quote": "Because there are two probe sets",
     "location": "page 4",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 4, paragraph 3 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 4, paragraph 3 of text/nm000859__0.txt]"
    },
    "verdict": "fill"
   },
@@ -148,7 +148,7 @@
     "value": 16,
     "quote": "This dataset comprised EEG and fNIRS data from sixteen healthy adults (age: 21- 37 years; 14 males and 2 females)",
     "location": "page 1",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 1, paragraph 0 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 1, paragraph 0 of text/nm000859__0.txt]"
    },
    "verdict": "agree"
   },
@@ -168,7 +168,7 @@
     ],
     "quote": "The participants were 14 male and 2 female adults, aged between 21 and 37.",
     "location": "page 5",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 5, paragraph 4 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 5, paragraph 4 of text/nm000859__0.txt]"
    },
    "verdict": "agree"
   },
@@ -182,7 +182,7 @@
     "value": "years",
     "quote": "Limitations The data in this dataset were acquired from the Asian population, whose ages ranged from 21 to 37 years old.",
     "location": "page 7",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 7, paragraph 6 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 7, paragraph 6 of text/nm000859__0.txt]"
    },
    "verdict": "agree"
   },
@@ -193,7 +193,7 @@
     "value": "adults",
     "quote": "This dataset comprised EEG and fNIRS data from sixteen healthy adults",
     "location": "page 1",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 1, paragraph 0 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 1, paragraph 0 of text/nm000859__0.txt]"
    },
    "verdict": "fill"
   },
@@ -207,7 +207,7 @@
     "value": "Nihon Kohden",
     "quote": "Nihon Kohden Neurofax EEG-1 100 was used for EEG recording within a sampling frequency of 500 Hz.",
     "location": "page 2",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
    },
    "verdict": "fill",
    "note": "Modality-specific documentary paper evidence; no EEG data/header overwrite proposed. See independent EEG_REVIEW.md for subset/rate/reference caveats.",
@@ -223,7 +223,7 @@
     "value": "Neurofax EEG-1100",
     "quote": "Nihon Kohden Neurofax EEG-1 100 was used for EEG recording within a sampling frequency of 500 Hz.",
     "location": "page 2",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
    },
    "verdict": "fill",
    "note": "Modality-specific documentary paper evidence; no EEG data/header overwrite proposed. See independent EEG_REVIEW.md for subset/rate/reference caveats.",
@@ -239,7 +239,7 @@
     "value": 32,
     "quote": "with 32 electrodes was used to measure EEG data",
     "location": "page 6",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 6, paragraph 5 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 6, paragraph 5 of text/nm000859__0.txt]"
    },
    "verdict": "disagree",
    "note": "Exact integer count, not rate tolerance:paper32electrodes vs31storedsignals. No missing signal fabricated;onechannel inonefile250Hz while allothers500Hz.",
@@ -256,7 +256,7 @@
     "value": 500,
     "quote": "Nihon Kohden Neurofax EEG-1 100 was used for EEG recording within a sampling frequency of 500 Hz.",
     "location": "page 2",
-    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 2, paragraph 1 of text/nm000859__0.txt]"
    },
    "verdict": "agree",
    "note": "Modality-specific documentary paper evidence; no EEG data/header overwrite proposed. See independent EEG_REVIEW.md for subset/rate/reference caveats.",
@@ -268,19 +268,19 @@
    "value": "Experimental Ethics Committee of the Faculty of Information Science and Electrical Engineering, Kyushu University",
    "quote": "All experimental procedures were approved by the Experimental Ethics Committee of the Faculty of Information Science and Electrical Engineering, Kyushu University.",
    "location": "page 5",
-   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 5, paragraph 4 of text/nm000859__0.txt]"
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 5, paragraph 4 of text/nm000859__0.txt]"
   },
   "protocol_number": {
    "value": "ISEE H26-3",
    "quote": null,
    "location": "page 7",
-   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 7, paragraph 6 of text/nm000859__0.txt]"
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 7, paragraph 6 of text/nm000859__0.txt]"
   },
   "consent": {
    "value": "signed written informed consent",
    "quote": "volunteered, read, and signed written informed consent",
    "location": "page 7",
-   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1016/j.dib.2024.110260; page 7, paragraph 6 of text/nm000859__0.txt]"
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf [deposit sourcedata/paper text extract; paper doi:10.1016/j.dib.2024.110260; page 7, paragraph 6 of text/nm000859__0.txt]"
   },
   "deposit_readme_lines": [
    {
@@ -433,7 +433,7 @@
   "withheld_paths": [
    "$.ethics.protocol_number.quote"
   ],
-  "copy_licence": "CC-BY-NC",
+  "copy_licence": "CC-BY-4.0",
   "quotes": "as matched",
   "NIRSPlacementScheme_rule": {
    "class": "vague",

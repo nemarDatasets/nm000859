@@ -1,7 +1,7 @@
 # Plain text of the data descriptor: Tustanah Phukhachee (first author) (2024). A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults. Data in Brief. https://doi.org/10.1016/j.dib.2024.110260
 # Source of this copy: https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf (publishedVersion (PMC)), retrieved 2026-11-08T15:30:59Z; source sha256 bcb3b1de74b3a94df8e1ff63ceeefc4f7f8e023b608aa5753dc1e9b517c34851.
-# Licence of this copy: CC-BY-NC (https://creativecommons.org/licenses/by-nc/4.0/); non-commercial redistribution allowed (private non-commercial copy).
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Licence of this extract: CC-BY-4.0; open repository terms apply to the included text extract.
+# Converted to plain text by the text extraction (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 

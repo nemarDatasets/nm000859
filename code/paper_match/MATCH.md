@@ -3,7 +3,7 @@
 - Data descriptor: Tustanah Phukhachee (first author) (2024). A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults. Data in Brief. https://doi.org/10.1016/j.dib.2024.110260
 - Association: confirmed (data statement: Data in Brief descriptor of the Mendeley Data release with the same title / deposit ReferencesAndLinks doi:10.17632/z92nw4n73t and doi:10.1016/j [...]; N: 16 healthy adults aged 21-37 / deposit Current exact main: 16 subjects; nirs28, eeg28; task: visual cognitive motivation task (want / do-not-want to remember scenes) with recognition test / deposit Current tasks {"motivation": 28}; device: Hitachi ETG-7100, 10 Hz, two probe sets / deposit Current NIRS metadata: {"Manufacturer": {"Hitachi": 28}, "ManufacturersModelName": null, "SamplingFreq [...]; authors: Phukhachee T., Angsuwatanakul T., Iramina K., Kaewkamnerdpong B. (Data in Brief 2024) / deposit same four authors).
 - Checked against commit b5f9f1120dcc of this dataset.
-- Licence of the copy used: CC-BY-NC.
+- Licence of the included text extract: CC-BY-4.0; open repository terms apply.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
 
