@@ -1,0 +1,42 @@
+{
+  "TaskName": "motivation",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 96,
+  "NIRSSourceOptodeCount": 48,
+  "NIRSDetectorOptodeCount": 48,
+  "RecordingDuration": 1616.0,
+  "RecordingType": "continuous",
+  "Manufacturer": "Hitachi",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        695,
+        830
+      ],
+      "Confidence": "stated",
+      "Source": "a release file (.csv) header (\"Measure Information\" block) (config wavelengths_evidence)",
+      "Quote": "Wave[nm],695,830"
+    },
+    "hb_unit": {
+      "Value": "mM*mm",
+      "Confidence": "software-convention",
+      "Source": "https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sutoko et al. 2018 Neurophotonics 5(4):045001, doi:10.1117/1.NPh.5.4.045001, PMC6181242 (Hitachi R&D authors; Europe PMC fullTextXML)",
+      "Quote": "plttyp{2}='dCHb [mM mm]';  |  \"...they set a flag when a difference of amplitude between two consecutive samples was higher than 0.1 mmol mm.\" || the detected optical density data were converted into the product of hemoglobin concentration change and optical path length, which we define as ΔCO2H",
+      "Note": "Hitachi ETG Hb exports carry no unit line; the vendor convention (Hitachi POTATo platform + Hitachi-author papers) is mM*mm (concentration change x unknown optical path length). Magnitude is consistent (median |x| ~0.05-0.3) but cannot by itself separate mM*mm from uM. Not convertible to M without a path length. Paper PMC10964074 (Data in Brief 2024) names device, no unit."
+    },
+    "sampling_frequency": {
+      "Value": 10,
+      "Confidence": "paper",
+      "Source": "PMC10964074 (doi:10.1016/j.dib.2024.110260)",
+      "Quote": "The fNIRS data were measured by Hitachi ETG-7100 with a 10 Hz sampling frequency."
+    },
+    "device": {
+      "Value": "Hitachi ETG-7100",
+      "Confidence": "paper",
+      "Source": "PMC10964074",
+      "Quote": "the raw data in comma-separated values file format (.csv) from the measurement machine (Hitachi NIRS ETG-7100)."
+    }
+  },
+  "ManufacturersModelName": "ETG-7100",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}

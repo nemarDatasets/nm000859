@@ -1,0 +1,229 @@
+{
+ "base": "ba3388d7390fc18c8fe074439bc610101461fcae",
+ "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "inputs": {
+  "C": {
+   "base": "ba3388d7390fc18c8fe074439bc610101461fcae",
+   "json_sha256": "5bf01d5a3496038da65cb0d7ab1afb94ba4e84d5df78112c27fd7031dd1fc2fb",
+   "path": "<WORK_DIR>",
+   "ready_sha256": "613133304ae730daaf6c868aabca9e30b3163903b735e3dba8ee7f489ceea79b"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "C": {
+   "codes_added": 116,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "1",
+     "quote": "The three events occurring during each trial are shown in column “ Mark ,” where 1 represents when the stimulus appeared",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10964074/fullTextXML"
+    },
+    {
+     "code": "2",
+     "quote": "2 represents when the stimulus disappeared",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10964074/fullTextXML"
+    },
+    {
+     "code": "3",
+     "quote": "and 3 represents when the response was given.",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10964074/fullTextXML"
+    },
+    {
+     "code": "DC trigger 9",
+     "quote": "the onset time for all events is provided in the form of an identical trigger (“Annotation”) DC9",
+     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10964074/fullTextXML"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "sub-01/eeg/sub-01_task-motivation_run-1_events.json",
+    "sub-01/eeg/sub-01_task-motivation_run-2_events.json",
+    "sub-02/eeg/sub-02_task-motivation_events.json",
+    "sub-03/eeg/sub-03_task-motivation_events.json",
+    "sub-04/eeg/sub-04_task-motivation_events.json",
+    "sub-05/eeg/sub-05_task-motivation_run-1_events.json",
+    "sub-05/eeg/sub-05_task-motivation_run-2_events.json",
+    "sub-06/eeg/sub-06_task-motivation_run-1_events.json",
+    "sub-06/eeg/sub-06_task-motivation_run-2_events.json",
+    "sub-07/eeg/sub-07_task-motivation_events.json",
+    "sub-08/eeg/sub-08_task-motivation_run-1_events.json",
+    "sub-08/eeg/sub-08_task-motivation_run-2_events.json",
+    "sub-09/eeg/sub-09_task-motivation_run-1_events.json",
+    "sub-09/eeg/sub-09_task-motivation_run-2_events.json",
+    "sub-10/eeg/sub-10_task-motivation_run-1_events.json",
+    "sub-10/eeg/sub-10_task-motivation_run-2_events.json",
+    "sub-11/eeg/sub-11_task-motivation_run-1_events.json",
+    "sub-11/eeg/sub-11_task-motivation_run-2_events.json",
+    "sub-12/eeg/sub-12_task-motivation_run-1_events.json",
+    "sub-12/eeg/sub-12_task-motivation_run-2_events.json",
+    "sub-13/eeg/sub-13_task-motivation_run-1_events.json",
+    "sub-13/eeg/sub-13_task-motivation_run-2_events.json",
+    "sub-14/eeg/sub-14_task-motivation_run-1_events.json",
+    "sub-14/eeg/sub-14_task-motivation_run-2_events.json",
+    "sub-15/eeg/sub-15_task-motivation_run-1_events.json",
+    "sub-15/eeg/sub-15_task-motivation_run-2_events.json",
+    "sub-16/eeg/sub-16_task-motivation_run-1_events.json",
+    "sub-16/eeg/sub-16_task-motivation_run-2_events.json",
+    "task-motivation_events.json"
+   ],
+   "n_levels": 4,
+   "payload_base": "ba3388d7390fc18c8fe074439bc610101461fcae",
+   "per_file": [
+    {
+     "codes_added": 4,
+     "file": "sub-01/eeg/sub-01_task-motivation_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-01/eeg/sub-01_task-motivation_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-02/eeg/sub-02_task-motivation_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-03/eeg/sub-03_task-motivation_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-04/eeg/sub-04_task-motivation_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-05/eeg/sub-05_task-motivation_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-05/eeg/sub-05_task-motivation_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-06/eeg/sub-06_task-motivation_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-06/eeg/sub-06_task-motivation_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-07/eeg/sub-07_task-motivation_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-08/eeg/sub-08_task-motivation_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-08/eeg/sub-08_task-motivation_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-09/eeg/sub-09_task-motivation_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-09/eeg/sub-09_task-motivation_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-10/eeg/sub-10_task-motivation_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-10/eeg/sub-10_task-motivation_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-11/eeg/sub-11_task-motivation_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-11/eeg/sub-11_task-motivation_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-12/eeg/sub-12_task-motivation_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-12/eeg/sub-12_task-motivation_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-13/eeg/sub-13_task-motivation_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-13/eeg/sub-13_task-motivation_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-14/eeg/sub-14_task-motivation_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-14/eeg/sub-14_task-motivation_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-15/eeg/sub-15_task-motivation_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-15/eeg/sub-15_task-motivation_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-16/eeg/sub-16_task-motivation_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "sub-16/eeg/sub-16_task-motivation_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 4,
+     "file": "task-motivation_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": []
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}

@@ -1,0 +1,134 @@
+{
+  "facts": {
+    "wavelengths": {
+      "value": [
+        695,
+        830
+      ],
+      "confidence": "stated",
+      "source": "a release file (.csv) header (\"Measure Information\" block) (config wavelengths_evidence)",
+      "quote": "Wave[nm],695,830"
+    },
+    "hb_unit": {
+      "value": "mM*mm",
+      "confidence": "software-convention",
+      "source": "https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sutoko et al. 2018 Neurophotonics 5(4):045001, doi:10.1117/1.NPh.5.4.045001, PMC6181242 (Hitachi R&D authors; Europe PMC fullTextXML)",
+      "quote": "plttyp{2}='dCHb [mM mm]';  |  \"...they set a flag when a difference of amplitude between two consecutive samples was higher than 0.1 mmol mm.\" || the detected optical density data were converted into the product of hemoglobin concentration change and optical path length, which we define as ΔCO2H",
+      "note": "Hitachi ETG Hb exports carry no unit line; the vendor convention (Hitachi POTATo platform + Hitachi-author papers) is mM*mm (concentration change x unknown optical path length). Magnitude is consistent (median |x| ~0.05-0.3) but cannot by itself separate mM*mm from uM. Not convertible to M without a path length. Paper PMC10964074 (Data in Brief 2024) names device, no unit."
+    },
+    "sampling_frequency": {
+      "value": 10,
+      "confidence": "paper",
+      "source": "PMC10964074 (doi:10.1016/j.dib.2024.110260)",
+      "quote": "The fNIRS data were measured by Hitachi ETG-7100 with a 10 Hz sampling frequency."
+    },
+    "device": {
+      "value": "Hitachi ETG-7100",
+      "confidence": "paper",
+      "source": "PMC10964074",
+      "quote": "the raw data in comma-separated values file format (.csv) from the measurement machine (Hitachi NIRS ETG-7100)."
+    },
+    "device.make": {
+      "value": "Hitachi",
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 2, paragraph 1 (paper/report match 2026-11-08)",
+      "quote": "The fNIRS data were measured by Hitachi ETG-7100 with a 10 Hz sampling frequency.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.model": {
+      "value": "ETG-7100",
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 2, paragraph 1 (paper/report match 2026-11-08)",
+      "quote": "The fNIRS data were measured by Hitachi ETG-7100 with a 10 Hz sampling frequency.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.sampling_rate_hz": {
+      "value": 10,
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 2, paragraph 1 (paper/report match 2026-11-08)",
+      "quote": "The fNIRS data were measured by Hitachi ETG-7100 with a 10 Hz sampling frequency.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.system": {
+      "value": "10-20",
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 2, paragraph 1 (paper/report match 2026-11-08)",
+      "quote": "EEG-fNIRS data were simultaneously measured at 32 shared locations based on the international 10/20 system",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (fNIRS channels and EEG electrodes at 32 shared 10/20 locations)"
+    },
+    "placement.holder": {
+      "value": "two probe sets",
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 4, paragraph 3 (paper/report match 2026-11-08)",
+      "quote": "Because there are two probe sets",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 16,
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 1, paragraph 0 (paper/report match 2026-11-08)",
+      "quote": "This dataset comprised EEG and fNIRS data from sixteen healthy adults (age: 21- 37 years; 14 males and 2 females)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_range": {
+      "value": [
+        21,
+        37
+      ],
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 5, paragraph 4 (paper/report match 2026-11-08)",
+      "quote": "The participants were 14 male and 2 female adults, aged between 21 and 37.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_unit": {
+      "value": "years",
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 7, paragraph 6 (paper/report match 2026-11-08)",
+      "quote": "Limitations The data in this dataset were acquired from the Asian population, whose ages ranged from 21 to 37 years old.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 1, paragraph 0 (paper/report match 2026-11-08)",
+      "quote": "This dataset comprised EEG and fNIRS data from sixteen healthy adults",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "eeg.make": {
+      "value": "Nihon Kohden",
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 2, paragraph 1 (paper/report match 2026-11-08)",
+      "quote": "Nihon Kohden Neurofax EEG-1 100 was used for EEG recording within a sampling frequency of 500 Hz.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (Modality-specific documentary paper evidence; no EEG data/header overwrite proposed. See independent EEG_REVIEW.md for subset/rate/reference caveats.)"
+    },
+    "eeg.model": {
+      "value": "Neurofax EEG-1100",
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 2, paragraph 1 (paper/report match 2026-11-08)",
+      "quote": "Nihon Kohden Neurofax EEG-1 100 was used for EEG recording within a sampling frequency of 500 Hz.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (Modality-specific documentary paper evidence; no EEG data/header overwrite proposed. See independent EEG_REVIEW.md for subset/rate/reference caveats.)"
+    },
+    "eeg.n_channels": {
+      "value": 32,
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 6, paragraph 5 (paper/report match 2026-11-08)",
+      "quote": "with 32 electrodes was used to measure EEG data",
+      "note": "paper/report match verdict disagree: the deposited data show 31; the data were kept (Exact integer count, not rate tolerance:paper32electrodes vs31storedsignals. No missing signal fabricated;onechannel inonefile250Hz while allothers500Hz.)"
+    },
+    "eeg.sampling_rate_hz": {
+      "value": 500,
+      "confidence": "paper",
+      "source": "data descriptor doi:10.1016/j.dib.2024.110260, page 2, paragraph 1 (paper/report match 2026-11-08)",
+      "quote": "Nihon Kohden Neurofax EEG-1 100 was used for EEG recording within a sampling frequency of 500 Hz.",
+      "note": "paper/report match verdict agree: the deposited data agree (Modality-specific documentary paper evidence; no EEG data/header overwrite proposed. See independent EEG_REVIEW.md for subset/rate/reference caveats.)"
+    }
+  },
+  "confidence_classes": {
+    "stated": "stated by the data release",
+    "paper": "stated by the associated paper",
+    "device-spec": "from the device specification, not the dataset",
+    "software-convention": "from the documented export convention of the software, not the dataset",
+    "derived-from-data": "derived from the data, not stated by the release"
+  },
+  "rule": "Find missing facts in the release, paper, device specification, software convention or data; record source, quote and confidence; never invent a value"
+}

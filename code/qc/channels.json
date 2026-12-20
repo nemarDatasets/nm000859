@@ -1,0 +1,98 @@
+{
+ "id": "mendeley_z92nw4n73t",
+ "qc_version": "qc-1",
+ "n_recordings": 28,
+ "n_read": 28,
+ "channels_per_recording": {
+  "96": 28
+ },
+ "n_subjects": 16,
+ "recordings_per_subject": {
+  "1": 4,
+  "2": 12
+ },
+ "channels_per_subject_max": {
+  "96": 16
+ },
+ "sources_used": {
+  "48": 28
+ },
+ "detectors_used": {
+  "48": 28
+ },
+ "sd_pairs": {
+  "48": 28
+ },
+ "wavelengths": {
+  "695,830": 28
+ },
+ "channel_types_total": {
+  "hbo": 1344,
+  "hbr": 1344
+ },
+ "channel_type_sets": {
+  "hbo:48,hbr:48": 28
+ },
+ "short_pairs": {
+  "0": 28
+ },
+ "short_how": {
+  "3D distance < 15 mm": 28
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-05/nirs/sub-05_task-motivation_run-1_nirs.snirf",
+   "subject": "05",
+   "why": [
+    "low cardiac power (z=-9.39)"
+   ]
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-motivation_run-2_nirs.snirf",
+   "subject": "05",
+   "why": [
+    "low cardiac power (z=-13.37)"
+   ]
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-motivation_run-1_nirs.snirf",
+   "subject": "10",
+   "why": [
+    "low cardiac power (z=-3.56)"
+   ]
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-motivation_run-1_nirs.snirf",
+   "subject": "11",
+   "why": [
+    "signal SD outlier (z=4.02)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 4,
+ "outlier_subjects": [
+  {
+   "subject": "05",
+   "z_sci": null,
+   "z_cardiac": -11.43
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 2688,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": null,
+  "cardiac_frac_median_of_recordings": 0.226718,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

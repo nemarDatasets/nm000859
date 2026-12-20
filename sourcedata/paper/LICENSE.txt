@@ -1,0 +1,10 @@
+Paper: A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults
+DOI: https://doi.org/10.1016/j.dib.2024.110260
+Journal / year: Data in Brief 2024
+File: 10.1016_j.dib.2024.110260.pdf (sha256 bcb3b1de74b3a94df8e1ff63ceeefc4f7f8e023b608aa5753dc1e9b517c34851, 713366 bytes)
+Downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf (final URL https://pmc-oa-opendata.s3.amazonaws.com/PMC10964074.1/PMC10964074.1.pdf)
+Version: publishedVersion (PMC)
+Licence: CC-BY-NC (https://creativecommons.org/licenses/by-nc/4.0/); non-commercial redistribution allowed (private non-commercial copy).
+Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC10964074.1/PMC10964074.1.json field "license_code" = 'CC BY-NC' (is_pmc_openaccess true); retrieved 2026-11-05T11:30:12Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.
+Non-commercial licence: included only because this NEMAR copy is private and non-commercial; remove before any public or commercial release.

@@ -1,0 +1,1545 @@
+{
+ "modality": "EEG",
+ "date_policy": "unknown",
+ "line_noise_decision": {
+  "value": null,
+  "per_recording": [
+   {
+    "ratio_50": 0.94,
+    "ratio_60": 1.26
+   },
+   {
+    "ratio_50": 1.01,
+    "ratio_60": 0.72
+   },
+   {
+    "ratio_50": 1.07,
+    "ratio_60": 1.06
+   }
+  ]
+ },
+ "skipped": [],
+ "summary": {
+  "n": 28,
+  "subjects": 16,
+  "sync": {
+   "shared": 28
+  },
+  "types": {
+   "eeg": 868
+  },
+  "hours": 14.204,
+  "eeg_median_abs_uV_range": [
+   12.597,
+   49.219
+  ],
+  "eeg_median_abs_dev_uV_range": [
+   8.008,
+   23.73
+  ],
+  "eeg_median_abs_diff_uV_range": [
+   0.879,
+   2.637
+  ],
+  "copies_equal": 28,
+  "sfreqs": [
+   500.0
+  ]
+ },
+ "items": [
+  {
+   "sub": "01",
+   "ses": null,
+   "task": "motivation",
+   "run": "1",
+   "n_events": 376,
+   "duration_s": 1595.5,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 23.926,
+     "p5_uV": -96.289,
+     "p95_uV": 35.156,
+     "median_abs_dev_uV": 15.625,
+     "median_abs_diff_uV": 2.051
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.94,
+     "ratio_60": 1.26
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 22.45,
+    "drift_ppm": 11.0,
+    "fit_offset_s": 22.4543,
+    "resid_ms_median": 22.13,
+    "resid_ms_max": 75.39,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-01_task-motivation_run-1_channels.tsv",
+    "sub-01_task-motivation_run-1_eeg.edf",
+    "sub-01_task-motivation_run-1_eeg.json",
+    "sub-01_task-motivation_run-1_events.json",
+    "sub-01_task-motivation_run-1_events.tsv"
+   ],
+   "source": "S01_part1.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 797750,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "01",
+   "ses": null,
+   "task": "motivation",
+   "run": "2",
+   "n_events": 376,
+   "duration_s": 1596.4,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 16.211,
+     "p5_uV": -59.863,
+     "p95_uV": 35.84,
+     "median_abs_dev_uV": 13.086,
+     "median_abs_diff_uV": 1.66
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.01,
+     "ratio_60": 0.72
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 21.386,
+    "drift_ppm": 3.7,
+    "fit_offset_s": 21.3819,
+    "resid_ms_median": 24.96,
+    "resid_ms_max": 76.32,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-01_task-motivation_run-2_channels.tsv",
+    "sub-01_task-motivation_run-2_eeg.edf",
+    "sub-01_task-motivation_run-2_eeg.json",
+    "sub-01_task-motivation_run-2_events.json",
+    "sub-01_task-motivation_run-2_events.tsv"
+   ],
+   "source": "S01_part2.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 798200,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "02",
+   "ses": null,
+   "task": "motivation",
+   "run": null,
+   "n_events": 750,
+   "duration_s": 3203.1,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 20.899,
+     "p5_uV": -60.645,
+     "p95_uV": 41.406,
+     "median_abs_dev_uV": 18.359,
+     "median_abs_diff_uV": 1.27
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.07,
+     "ratio_60": 1.06
+    }
+   },
+   "sync": {
+    "n_a": 750,
+    "n_b": 749,
+    "tol_s": 0.1,
+    "matched": 749,
+    "offset_s": 21.044,
+    "drift_ppm": -1.1,
+    "fit_offset_s": 21.0371,
+    "resid_ms_median": 25.55,
+    "resid_ms_max": 79.72,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-02_task-motivation_channels.tsv",
+    "sub-02_task-motivation_eeg.edf",
+    "sub-02_task-motivation_eeg.json",
+    "sub-02_task-motivation_events.json",
+    "sub-02_task-motivation_events.tsv"
+   ],
+   "source": "S02.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 1601550,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "03",
+   "ses": null,
+   "task": "motivation",
+   "run": null,
+   "n_events": 750,
+   "duration_s": 3189.6,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 35.351,
+     "p5_uV": -75.0,
+     "p95_uV": 88.574,
+     "median_abs_dev_uV": 13.281,
+     "median_abs_diff_uV": 1.758
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.02,
+     "ratio_60": 1.05
+    }
+   },
+   "sync": {
+    "n_a": 750,
+    "n_b": 749,
+    "tol_s": 0.1,
+    "matched": 749,
+    "offset_s": 23.061,
+    "drift_ppm": 2.8,
+    "fit_offset_s": 23.0675,
+    "resid_ms_median": 26.39,
+    "resid_ms_max": 85.07,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-03_task-motivation_channels.tsv",
+    "sub-03_task-motivation_eeg.edf",
+    "sub-03_task-motivation_eeg.json",
+    "sub-03_task-motivation_events.json",
+    "sub-03_task-motivation_events.tsv"
+   ],
+   "source": "S03.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 1594800,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "04",
+   "ses": null,
+   "task": "motivation",
+   "run": null,
+   "n_events": 751,
+   "duration_s": 3191.2,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 14.942,
+     "p5_uV": -72.559,
+     "p95_uV": 28.125,
+     "median_abs_dev_uV": 9.18,
+     "median_abs_diff_uV": 1.074
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.97,
+     "ratio_60": 1.02
+    }
+   },
+   "sync": {
+    "n_a": 751,
+    "n_b": 750,
+    "tol_s": 0.1,
+    "matched": 750,
+    "offset_s": 23.536,
+    "drift_ppm": 2.0,
+    "fit_offset_s": 23.5196,
+    "resid_ms_median": 25.23,
+    "resid_ms_max": 76.93,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-04_task-motivation_channels.tsv",
+    "sub-04_task-motivation_eeg.edf",
+    "sub-04_task-motivation_eeg.json",
+    "sub-04_task-motivation_events.json",
+    "sub-04_task-motivation_events.tsv"
+   ],
+   "source": "S04.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 1595600,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "05",
+   "ses": null,
+   "task": "motivation",
+   "run": "1",
+   "n_events": 374,
+   "duration_s": 1594.1,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 22.754,
+     "p5_uV": -69.141,
+     "p95_uV": 17.187,
+     "median_abs_dev_uV": 11.914,
+     "median_abs_diff_uV": 1.074
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.05,
+     "ratio_60": 1.17
+    }
+   },
+   "sync": {
+    "n_a": 374,
+    "n_b": 373,
+    "tol_s": 0.1,
+    "matched": 373,
+    "offset_s": 22.442,
+    "drift_ppm": -3.1,
+    "fit_offset_s": 22.4383,
+    "resid_ms_median": 24.42,
+    "resid_ms_max": 70.7,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-05_task-motivation_run-1_channels.tsv",
+    "sub-05_task-motivation_run-1_eeg.edf",
+    "sub-05_task-motivation_run-1_eeg.json",
+    "sub-05_task-motivation_run-1_events.json",
+    "sub-05_task-motivation_run-1_events.tsv"
+   ],
+   "source": "S05_part1.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 797050,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "05",
+   "ses": null,
+   "task": "motivation",
+   "run": "2",
+   "n_events": 375,
+   "duration_s": 1601.2,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 20.996,
+     "p5_uV": -74.024,
+     "p95_uV": 31.836,
+     "median_abs_dev_uV": 15.137,
+     "median_abs_diff_uV": 0.977
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.99,
+     "ratio_60": 1.29
+    }
+   },
+   "sync": {
+    "n_a": 375,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 374,
+    "offset_s": 20.952,
+    "drift_ppm": 3.0,
+    "fit_offset_s": 20.9562,
+    "resid_ms_median": 24.75,
+    "resid_ms_max": 77.08,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-05_task-motivation_run-2_channels.tsv",
+    "sub-05_task-motivation_run-2_eeg.edf",
+    "sub-05_task-motivation_run-2_eeg.json",
+    "sub-05_task-motivation_run-2_events.json",
+    "sub-05_task-motivation_run-2_events.tsv"
+   ],
+   "source": "S05_part2.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 800600,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "06",
+   "ses": null,
+   "task": "motivation",
+   "run": "1",
+   "n_events": 376,
+   "duration_s": 1603.6,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 19.531,
+     "p5_uV": -67.969,
+     "p95_uV": 46.582,
+     "median_abs_dev_uV": 12.793,
+     "median_abs_diff_uV": 2.246
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.0,
+     "ratio_60": 1.0
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 32.204,
+    "drift_ppm": -1.4,
+    "fit_offset_s": 32.2042,
+    "resid_ms_median": 25.02,
+    "resid_ms_max": 74.77,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-06_task-motivation_run-1_channels.tsv",
+    "sub-06_task-motivation_run-1_eeg.edf",
+    "sub-06_task-motivation_run-1_eeg.json",
+    "sub-06_task-motivation_run-1_events.json",
+    "sub-06_task-motivation_run-1_events.tsv"
+   ],
+   "source": "S06_part1.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 801800,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "06",
+   "ses": null,
+   "task": "motivation",
+   "run": "2",
+   "n_events": 375,
+   "duration_s": 1597.3,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 17.774,
+     "p5_uV": -79.59,
+     "p95_uV": 30.176,
+     "median_abs_dev_uV": 11.914,
+     "median_abs_diff_uV": 2.637
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.87,
+     "ratio_60": 1.02
+    }
+   },
+   "sync": {
+    "n_a": 375,
+    "n_b": 374,
+    "tol_s": 0.1,
+    "matched": 374,
+    "offset_s": 22.51,
+    "drift_ppm": 4.9,
+    "fit_offset_s": 22.5064,
+    "resid_ms_median": 24.12,
+    "resid_ms_max": 75.39,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-06_task-motivation_run-2_channels.tsv",
+    "sub-06_task-motivation_run-2_eeg.edf",
+    "sub-06_task-motivation_run-2_eeg.json",
+    "sub-06_task-motivation_run-2_events.json",
+    "sub-06_task-motivation_run-2_events.tsv"
+   ],
+   "source": "S06_part2.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 798650,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "07",
+   "ses": null,
+   "task": "motivation",
+   "run": null,
+   "n_events": 750,
+   "duration_s": 3192.2,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 35.742,
+     "p5_uV": -84.278,
+     "p95_uV": 4.004,
+     "median_abs_dev_uV": 12.598,
+     "median_abs_diff_uV": 2.246
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.01,
+     "ratio_60": 0.97
+    }
+   },
+   "sync": {
+    "n_a": 750,
+    "n_b": 749,
+    "tol_s": 0.1,
+    "matched": 749,
+    "offset_s": 23.0,
+    "drift_ppm": 1.7,
+    "fit_offset_s": 22.9965,
+    "resid_ms_median": 27.42,
+    "resid_ms_max": 85.33,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-07_task-motivation_channels.tsv",
+    "sub-07_task-motivation_eeg.edf",
+    "sub-07_task-motivation_eeg.json",
+    "sub-07_task-motivation_events.json",
+    "sub-07_task-motivation_events.tsv"
+   ],
+   "source": "S07.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 1596100,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "08",
+   "ses": null,
+   "task": "motivation",
+   "run": "1",
+   "n_events": 372,
+   "duration_s": 1594.9,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 16.211,
+     "p5_uV": -34.961,
+     "p95_uV": 44.043,
+     "median_abs_dev_uV": 12.012,
+     "median_abs_diff_uV": 1.465
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.97,
+     "ratio_60": 1.06
+    }
+   },
+   "sync": {
+    "n_a": 372,
+    "n_b": 371,
+    "tol_s": 0.1,
+    "matched": 371,
+    "offset_s": 22.856,
+    "drift_ppm": 1.3,
+    "fit_offset_s": 22.8457,
+    "resid_ms_median": 27.28,
+    "resid_ms_max": 80.13,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-08_task-motivation_run-1_channels.tsv",
+    "sub-08_task-motivation_run-1_eeg.edf",
+    "sub-08_task-motivation_run-1_eeg.json",
+    "sub-08_task-motivation_run-1_events.json",
+    "sub-08_task-motivation_run-1_events.tsv"
+   ],
+   "source": "S08_part1.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 797450,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "08",
+   "ses": null,
+   "task": "motivation",
+   "run": "2",
+   "n_events": 371,
+   "duration_s": 1605.8,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 15.235,
+     "p5_uV": -50.195,
+     "p95_uV": 26.172,
+     "median_abs_dev_uV": 10.547,
+     "median_abs_diff_uV": 2.441
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.97,
+     "ratio_60": 1.19
+    }
+   },
+   "sync": {
+    "n_a": 371,
+    "n_b": 373,
+    "tol_s": 0.1,
+    "matched": 370,
+    "offset_s": 21.966,
+    "drift_ppm": -1.8,
+    "fit_offset_s": 21.9841,
+    "resid_ms_median": 26.02,
+    "resid_ms_max": 76.52,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-08_task-motivation_run-2_channels.tsv",
+    "sub-08_task-motivation_run-2_eeg.edf",
+    "sub-08_task-motivation_run-2_eeg.json",
+    "sub-08_task-motivation_run-2_events.json",
+    "sub-08_task-motivation_run-2_events.tsv"
+   ],
+   "source": "S08_part2.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 802900,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "09",
+   "ses": null,
+   "task": "motivation",
+   "run": "1",
+   "n_events": 376,
+   "duration_s": 1597.5,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 17.773,
+     "p5_uV": -48.242,
+     "p95_uV": 58.984,
+     "median_abs_dev_uV": 12.598,
+     "median_abs_diff_uV": 2.539
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.01,
+     "ratio_60": 0.99
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 24.66,
+    "drift_ppm": -7.2,
+    "fit_offset_s": 24.6747,
+    "resid_ms_median": 23.78,
+    "resid_ms_max": 80.61,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-09_task-motivation_run-1_channels.tsv",
+    "sub-09_task-motivation_run-1_eeg.edf",
+    "sub-09_task-motivation_run-1_eeg.json",
+    "sub-09_task-motivation_run-1_events.json",
+    "sub-09_task-motivation_run-1_events.tsv"
+   ],
+   "source": "S09_part1.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 798750,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "09",
+   "ses": null,
+   "task": "motivation",
+   "run": "2",
+   "n_events": 376,
+   "duration_s": 1596.9,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 16.699,
+     "p5_uV": -44.238,
+     "p95_uV": 63.379,
+     "median_abs_dev_uV": 15.039,
+     "median_abs_diff_uV": 2.246
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.04,
+     "ratio_60": 0.9
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 20.162,
+    "drift_ppm": 5.6,
+    "fit_offset_s": 20.1701,
+    "resid_ms_median": 24.99,
+    "resid_ms_max": 76.13,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-09_task-motivation_run-2_channels.tsv",
+    "sub-09_task-motivation_run-2_eeg.edf",
+    "sub-09_task-motivation_run-2_eeg.json",
+    "sub-09_task-motivation_run-2_events.json",
+    "sub-09_task-motivation_run-2_events.tsv"
+   ],
+   "source": "S09_part2.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 798450,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "10",
+   "ses": null,
+   "task": "motivation",
+   "run": "1",
+   "n_events": 376,
+   "duration_s": 1594.5,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 34.668,
+     "p5_uV": -95.703,
+     "p95_uV": 53.418,
+     "median_abs_dev_uV": 21.191,
+     "median_abs_diff_uV": 1.758
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.97,
+     "ratio_60": 1.07
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 21.886,
+    "drift_ppm": -3.0,
+    "fit_offset_s": 21.8868,
+    "resid_ms_median": 21.48,
+    "resid_ms_max": 76.86,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-10_task-motivation_run-1_channels.tsv",
+    "sub-10_task-motivation_run-1_eeg.edf",
+    "sub-10_task-motivation_run-1_eeg.json",
+    "sub-10_task-motivation_run-1_events.json",
+    "sub-10_task-motivation_run-1_events.tsv"
+   ],
+   "source": "S10_part1.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 797250,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "10",
+   "ses": null,
+   "task": "motivation",
+   "run": "2",
+   "n_events": 376,
+   "duration_s": 1595.4,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 24.512,
+     "p5_uV": -71.387,
+     "p95_uV": 45.019,
+     "median_abs_dev_uV": 12.598,
+     "median_abs_diff_uV": 1.367
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.97,
+     "ratio_60": 0.86
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 18.846,
+    "drift_ppm": 0.5,
+    "fit_offset_s": 18.8363,
+    "resid_ms_median": 24.72,
+    "resid_ms_max": 77.61,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-10_task-motivation_run-2_channels.tsv",
+    "sub-10_task-motivation_run-2_eeg.edf",
+    "sub-10_task-motivation_run-2_eeg.json",
+    "sub-10_task-motivation_run-2_events.json",
+    "sub-10_task-motivation_run-2_events.tsv"
+   ],
+   "source": "S10_part2.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 797700,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "11",
+   "ses": null,
+   "task": "motivation",
+   "run": "1",
+   "n_events": 376,
+   "duration_s": 1596.7,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 25.488,
+     "p5_uV": -114.356,
+     "p95_uV": 57.91,
+     "median_abs_dev_uV": 17.871,
+     "median_abs_diff_uV": 0.977
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.9,
+     "ratio_60": 0.93
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 22.086,
+    "drift_ppm": -1.7,
+    "fit_offset_s": 22.0852,
+    "resid_ms_median": 23.18,
+    "resid_ms_max": 73.2,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-11_task-motivation_run-1_channels.tsv",
+    "sub-11_task-motivation_run-1_eeg.edf",
+    "sub-11_task-motivation_run-1_eeg.json",
+    "sub-11_task-motivation_run-1_events.json",
+    "sub-11_task-motivation_run-1_events.tsv"
+   ],
+   "source": "S11_part1.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 798350,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "11",
+   "ses": null,
+   "task": "motivation",
+   "run": "2",
+   "n_events": 372,
+   "duration_s": 1601.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 22.656,
+     "p5_uV": -101.856,
+     "p95_uV": 48.828,
+     "median_abs_dev_uV": 19.434,
+     "median_abs_diff_uV": 0.977
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.1,
+     "ratio_60": 1.05
+    }
+   },
+   "sync": {
+    "n_a": 372,
+    "n_b": 371,
+    "tol_s": 0.1,
+    "matched": 369,
+    "offset_s": 19.052,
+    "drift_ppm": -0.1,
+    "fit_offset_s": 19.0556,
+    "resid_ms_median": 25.45,
+    "resid_ms_max": 76.47,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-11_task-motivation_run-2_channels.tsv",
+    "sub-11_task-motivation_run-2_eeg.edf",
+    "sub-11_task-motivation_run-2_eeg.json",
+    "sub-11_task-motivation_run-2_events.json",
+    "sub-11_task-motivation_run-2_events.tsv"
+   ],
+   "source": "S11_part2.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 800500,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "12",
+   "ses": null,
+   "task": "motivation",
+   "run": "1",
+   "n_events": 376,
+   "duration_s": 1597.8,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 18.945,
+     "p5_uV": -48.731,
+     "p95_uV": 50.488,
+     "median_abs_dev_uV": 14.648,
+     "median_abs_diff_uV": 1.562
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.05,
+     "ratio_60": 1.07
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 374,
+    "tol_s": 0.1,
+    "matched": 374,
+    "offset_s": 21.048,
+    "drift_ppm": 1.4,
+    "fit_offset_s": 21.0335,
+    "resid_ms_median": 27.21,
+    "resid_ms_max": 80.24,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-12_task-motivation_run-1_channels.tsv",
+    "sub-12_task-motivation_run-1_eeg.edf",
+    "sub-12_task-motivation_run-1_eeg.json",
+    "sub-12_task-motivation_run-1_events.json",
+    "sub-12_task-motivation_run-1_events.tsv"
+   ],
+   "source": "S12_part1.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 798900,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "12",
+   "ses": null,
+   "task": "motivation",
+   "run": "2",
+   "n_events": 372,
+   "duration_s": 1602.4,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 20.606,
+     "p5_uV": -58.203,
+     "p95_uV": 59.18,
+     "median_abs_dev_uV": 16.113,
+     "median_abs_diff_uV": 1.562
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.98,
+     "ratio_60": 0.89
+    }
+   },
+   "sync": {
+    "n_a": 372,
+    "n_b": 372,
+    "tol_s": 0.1,
+    "matched": 371,
+    "offset_s": 19.008,
+    "drift_ppm": -3.8,
+    "fit_offset_s": 19.0075,
+    "resid_ms_median": 26.88,
+    "resid_ms_max": 74.11,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-12_task-motivation_run-2_channels.tsv",
+    "sub-12_task-motivation_run-2_eeg.edf",
+    "sub-12_task-motivation_run-2_eeg.json",
+    "sub-12_task-motivation_run-2_events.json",
+    "sub-12_task-motivation_run-2_events.tsv"
+   ],
+   "source": "S12_part2.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 801200,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "13",
+   "ses": null,
+   "task": "motivation",
+   "run": "1",
+   "n_events": 376,
+   "duration_s": 1595.9,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 17.578,
+     "p5_uV": -52.051,
+     "p95_uV": 35.156,
+     "median_abs_dev_uV": 13.086,
+     "median_abs_diff_uV": 1.367
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.95,
+     "ratio_60": 1.07
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 18.852,
+    "drift_ppm": 6.7,
+    "fit_offset_s": 18.8406,
+    "resid_ms_median": 26.06,
+    "resid_ms_max": 78.13,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-13_task-motivation_run-1_channels.tsv",
+    "sub-13_task-motivation_run-1_eeg.edf",
+    "sub-13_task-motivation_run-1_eeg.json",
+    "sub-13_task-motivation_run-1_events.json",
+    "sub-13_task-motivation_run-1_events.tsv"
+   ],
+   "source": "S13_part1.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 797950,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "13",
+   "ses": null,
+   "task": "motivation",
+   "run": "2",
+   "n_events": 376,
+   "duration_s": 1599.3,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 13.281,
+     "p5_uV": -42.383,
+     "p95_uV": 29.883,
+     "median_abs_dev_uV": 11.23,
+     "median_abs_diff_uV": 0.879
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.9,
+     "ratio_60": 1.01
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 18.456,
+    "drift_ppm": 8.3,
+    "fit_offset_s": 18.4638,
+    "resid_ms_median": 25.83,
+    "resid_ms_max": 78.68,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-13_task-motivation_run-2_channels.tsv",
+    "sub-13_task-motivation_run-2_eeg.edf",
+    "sub-13_task-motivation_run-2_eeg.json",
+    "sub-13_task-motivation_run-2_events.json",
+    "sub-13_task-motivation_run-2_events.tsv"
+   ],
+   "source": "S13_part2.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 799650,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "14",
+   "ses": null,
+   "task": "motivation",
+   "run": "1",
+   "n_events": 375,
+   "duration_s": 1600.7,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 27.93,
+     "p5_uV": -77.051,
+     "p95_uV": 64.551,
+     "median_abs_dev_uV": 23.73,
+     "median_abs_diff_uV": 2.148
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.92,
+     "ratio_60": 1.02
+    }
+   },
+   "sync": {
+    "n_a": 375,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 374,
+    "offset_s": 19.288,
+    "drift_ppm": 5.6,
+    "fit_offset_s": 19.2843,
+    "resid_ms_median": 26.4,
+    "resid_ms_max": 78.72,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-14_task-motivation_run-1_channels.tsv",
+    "sub-14_task-motivation_run-1_eeg.edf",
+    "sub-14_task-motivation_run-1_eeg.json",
+    "sub-14_task-motivation_run-1_events.json",
+    "sub-14_task-motivation_run-1_events.tsv"
+   ],
+   "source": "S14_part1.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 800350,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "14",
+   "ses": null,
+   "task": "motivation",
+   "run": "2",
+   "n_events": 376,
+   "duration_s": 1600.2,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 20.215,
+     "p5_uV": -73.047,
+     "p95_uV": 27.637,
+     "median_abs_dev_uV": 15.527,
+     "median_abs_diff_uV": 1.074
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.23,
+     "ratio_60": 0.95
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 18.416,
+    "drift_ppm": 5.0,
+    "fit_offset_s": 18.412,
+    "resid_ms_median": 23.42,
+    "resid_ms_max": 75.33,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-14_task-motivation_run-2_channels.tsv",
+    "sub-14_task-motivation_run-2_eeg.edf",
+    "sub-14_task-motivation_run-2_eeg.json",
+    "sub-14_task-motivation_run-2_events.json",
+    "sub-14_task-motivation_run-2_events.tsv"
+   ],
+   "source": "S14_part2.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 800100,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "15",
+   "ses": null,
+   "task": "motivation",
+   "run": "1",
+   "n_events": 752,
+   "duration_s": 1597.9,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 19.043,
+     "p5_uV": -32.422,
+     "p95_uV": 55.273,
+     "median_abs_dev_uV": 14.062,
+     "median_abs_diff_uV": 1.074
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.95,
+     "ratio_60": 1.07
+    }
+   },
+   "sync": {
+    "n_a": 752,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 20.254,
+    "drift_ppm": 2.9,
+    "fit_offset_s": 20.2577,
+    "resid_ms_median": 24.55,
+    "resid_ms_max": 75.96,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-15_task-motivation_run-1_channels.tsv",
+    "sub-15_task-motivation_run-1_eeg.edf",
+    "sub-15_task-motivation_run-1_eeg.json",
+    "sub-15_task-motivation_run-1_events.json",
+    "sub-15_task-motivation_run-1_events.tsv"
+   ],
+   "source": "S15_part1.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 798950,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "15",
+   "ses": null,
+   "task": "motivation",
+   "run": "2",
+   "n_events": 376,
+   "duration_s": 1596.5,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 49.219,
+     "p5_uV": -102.051,
+     "p95_uV": -9.375,
+     "median_abs_dev_uV": 8.301,
+     "median_abs_diff_uV": 0.977
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.97,
+     "ratio_60": 1.06
+    }
+   },
+   "sync": {
+    "n_a": 376,
+    "n_b": 375,
+    "tol_s": 0.1,
+    "matched": 375,
+    "offset_s": 19.124,
+    "drift_ppm": 0.2,
+    "fit_offset_s": 19.1217,
+    "resid_ms_median": 25.95,
+    "resid_ms_max": 74.09,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-15_task-motivation_run-2_channels.tsv",
+    "sub-15_task-motivation_run-2_eeg.edf",
+    "sub-15_task-motivation_run-2_eeg.json",
+    "sub-15_task-motivation_run-2_events.json",
+    "sub-15_task-motivation_run-2_events.tsv"
+   ],
+   "source": "S15_part2.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 798250,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "16",
+   "ses": null,
+   "task": "motivation",
+   "run": "1",
+   "n_events": 375,
+   "duration_s": 1596.2,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 14.551,
+     "p5_uV": -52.344,
+     "p95_uV": 14.453,
+     "median_abs_dev_uV": 8.008,
+     "median_abs_diff_uV": 1.367
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.1,
+     "ratio_60": 0.88
+    }
+   },
+   "sync": {
+    "n_a": 375,
+    "n_b": 374,
+    "tol_s": 0.1,
+    "matched": 374,
+    "offset_s": 21.658,
+    "drift_ppm": -4.8,
+    "fit_offset_s": 21.6725,
+    "resid_ms_median": 25.97,
+    "resid_ms_max": 75.04,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-16_task-motivation_run-1_channels.tsv",
+    "sub-16_task-motivation_run-1_eeg.edf",
+    "sub-16_task-motivation_run-1_eeg.json",
+    "sub-16_task-motivation_run-1_events.json",
+    "sub-16_task-motivation_run-1_events.tsv"
+   ],
+   "source": "S16_part1.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 798100,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "16",
+   "ses": null,
+   "task": "motivation",
+   "run": "2",
+   "n_events": 375,
+   "duration_s": 1599.3,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 12.597,
+     "p5_uV": -55.664,
+     "p95_uV": 30.859,
+     "median_abs_dev_uV": 9.18,
+     "median_abs_diff_uV": 1.562
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.93,
+     "ratio_60": 1.03
+    }
+   },
+   "sync": {
+    "n_a": 375,
+    "n_b": 374,
+    "tol_s": 0.1,
+    "matched": 374,
+    "offset_s": 19.0,
+    "drift_ppm": -8.3,
+    "fit_offset_s": 19.0069,
+    "resid_ms_median": 21.98,
+    "resid_ms_max": 77.82,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-16_task-motivation_run-2_channels.tsv",
+    "sub-16_task-motivation_run-2_eeg.edf",
+    "sub-16_task-motivation_run-2_eeg.json",
+    "sub-16_task-motivation_run-2_events.json",
+    "sub-16_task-motivation_run-2_events.tsv"
+   ],
+   "source": "S16_part2.edf",
+   "sampling_frequency": 500.0,
+   "n_samples": 799650,
+   "channel_types": {
+    "eeg": 31
+   },
+   "copy_data_bytes_equal": true
+  }
+ ],
+ "annotation_txt_vs_edf": [
+  {
+   "txt": 376,
+   "edf": 376,
+   "onsets_equal": true
+  },
+  {
+   "txt": 376,
+   "edf": 376,
+   "onsets_equal": true
+  },
+  {
+   "txt": 750,
+   "edf": 750,
+   "onsets_equal": true
+  },
+  {
+   "txt": 750,
+   "edf": 750,
+   "onsets_equal": true
+  },
+  {
+   "txt": 751,
+   "edf": 751,
+   "onsets_equal": true
+  },
+  {
+   "txt": 374,
+   "edf": 374,
+   "onsets_equal": true
+  },
+  {
+   "txt": 375,
+   "edf": 375,
+   "onsets_equal": true
+  },
+  {
+   "txt": 342,
+   "edf": 376,
+   "onsets_equal": false
+  },
+  {
+   "txt": 375,
+   "edf": 375,
+   "onsets_equal": true
+  },
+  {
+   "txt": 750,
+   "edf": 750,
+   "onsets_equal": true
+  },
+  {
+   "txt": 372,
+   "edf": 372,
+   "onsets_equal": true
+  },
+  {
+   "txt": 371,
+   "edf": 371,
+   "onsets_equal": true
+  },
+  {
+   "txt": 376,
+   "edf": 376,
+   "onsets_equal": true
+  },
+  {
+   "txt": 376,
+   "edf": 376,
+   "onsets_equal": true
+  },
+  {
+   "txt": 376,
+   "edf": 376,
+   "onsets_equal": true
+  },
+  {
+   "txt": 376,
+   "edf": 376,
+   "onsets_equal": true
+  },
+  {
+   "txt": 376,
+   "edf": 376,
+   "onsets_equal": true
+  },
+  {
+   "txt": 372,
+   "edf": 372,
+   "onsets_equal": true
+  },
+  {
+   "txt": 376,
+   "edf": 376,
+   "onsets_equal": true
+  },
+  {
+   "txt": 372,
+   "edf": 372,
+   "onsets_equal": true
+  },
+  {
+   "txt": 376,
+   "edf": 376,
+   "onsets_equal": true
+  },
+  {
+   "txt": 376,
+   "edf": 376,
+   "onsets_equal": true
+  },
+  {
+   "txt": 375,
+   "edf": 375,
+   "onsets_equal": true
+  },
+  {
+   "txt": 376,
+   "edf": 376,
+   "onsets_equal": true
+  },
+  {
+   "txt": 752,
+   "edf": 752,
+   "onsets_equal": true
+  },
+  {
+   "txt": 376,
+   "edf": 376,
+   "onsets_equal": true
+  },
+  {
+   "txt": 375,
+   "edf": 375,
+   "onsets_equal": true
+  },
+  {
+   "txt": 375,
+   "edf": 375,
+   "onsets_equal": true
+  }
+ ],
+ "channel_rates_below_file_rate": {
+  "S01_part2.edf": [
+   [
+    "A26",
+    250.0
+   ]
+  ]
+ }
+}

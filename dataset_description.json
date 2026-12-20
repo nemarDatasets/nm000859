@@ -1,0 +1,51 @@
+{
+  "Name": "A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Kaewkamnerdpong, Boonserm",
+    "Iramina, Keiji",
+    "Angsuwatanakul, Thanate",
+    "Phukhachee, Tustanah"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/z92nw4n73t",
+    "https://data.mendeley.com/datasets/z92nw4n73t",
+    "https://doi.org/10.1016/j.dib.2024.110260"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: Hitachi ETG csv exports."
+    },
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "518b640682",
+      "CodeURL": "https://github.com/nemarDatasets/nm000859/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    },
+    {
+      "Name": "fnirs_modal modality complement (ieeg-discovery-agent, scripts/fnirs_modal)",
+      "Version": "fcf7fc8e53",
+      "CodeURL": "https://github.com/eegdash/ieeg-discovery-agent/tree/fnirs-modal-1108/scripts/fnirs_modal",
+      "Description": "Adds the EEG recordings of the same public release to this NEMAR deposit (BIDS 1.10 datatypes; fNIRS files unchanged)."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/z92nw4n73t",
+      "URL": "https://data.mendeley.com/datasets/z92nw4n73t",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.dib.2024.110260).",
+  "EthicsApprovals": [
+    "All experimental procedures were approved by the Experimental Ethics Committee of the Faculty of Information Science and Electrical Engineering, Kyushu University."
+  ],
+  "Funding": [
+    "Hitachi Scholarship Foundation",
+    "King Mongkut's University of Technology Thonburi"
+  ],
+  "Version": "1.0.21"
+}

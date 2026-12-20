@@ -1,0 +1,4 @@
+Licence of the original release (mendeley:z92nw4n73t) as stated by the source: CC-BY-4.0
+Licence URL: https://creativecommons.org/licenses/by/4.0/legalcode
+Licence statement source: DataCite rightsList
+Redistribution (census reading of the licence): open

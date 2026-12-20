@@ -1,0 +1,18 @@
+{
+ "id": "mendeley_z92nw4n73t",
+ "cid": "mendeley:z92nw4n73t",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "14.95",
+ "participants": "5",
+ "format": "generic:csv",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "4.52",
+ "n_files": "224",
+ "bids_compliant": "no",
+ "local_path": "<WORK_DIR>",
+ "title": "A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults"
+}

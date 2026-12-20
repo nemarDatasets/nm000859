@@ -1,0 +1,22 @@
+{
+ "reader": "hitachi_csv",
+ "allow_failures": true,
+ "subject_regex": "(?:^|/)S0*(\\d+)_",
+ "run_regex": "_Part(\\d+)_",
+ "subjects_expected": 16,
+ "subjects_evidence": "16 distinct Sxx codes in the csv file names (12 split into _Part1/_Part2); paper: sixteen healthy adults",
+ "task": "motivation",
+ "events_note": "Marker codes 1, 2, 3 are the Mark column values of the Hitachi export; see the associated paper (doi:10.1016/j.dib.2024.110260) for their meaning. Per-epoch condition types are in the source files Sxx_type.xlsx.",
+ "known_gaps": [
+  "The exported Hb data carry the device's 0.1 s moving average (source header).",
+  "Simultaneous EEG (EDF), preprocessed and saccade .mat files and the per-subject Sxx_type.xlsx epoch tables are not converted; they stay in the source release."
+ ],
+ "wavelengths": [
+  695,
+  830
+ ],
+ "wavelengths_evidence": "source_file: Wave[nm],695,830 (release: S*_Part*_Probe*_{Oxy,Deoxy}.csv header (\"Measure Information\" block))",
+ "known_issues": [
+  "The release does not state the unit of the HbO/HbR values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit)"
+ ]
+}

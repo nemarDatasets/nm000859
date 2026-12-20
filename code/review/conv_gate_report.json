@@ -1,0 +1,46 @@
+{
+ "id": "mendeley_z92nw4n73t",
+ "cid": "mendeley:z92nw4n73t",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 705,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 560,
+   "warning:JSON_KEY_RECOMMENDED": 145
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 28,
+  "ok": 28,
+  "data_exact": 28,
+  "n_times_ok": 28,
+  "time_equal": 28,
+  "mne_ok": 28
+ },
+ "events": {
+  "expected": 11978,
+  "tsv": 11978,
+  "src_stim_rows": 11978,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 151,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 151,
+ "bytes": 410270748,
+ "subjects": 16,
+ "hours": 14.355,
+ "verdict": "GATE_OK",
+ "reasons": []
+}
