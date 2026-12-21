@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # convert_gate.sh <plan id> <code snapshot dir> [limit]: convert one dataset and run its gates (inside a Job).
 # Tree: DATA_ROOT ; reports: DATA_ROOT ; status: DATA_ROOT
-# An existing non-empty tree is moved aside (bids.prev-<ts>), never deleted. One converter at a time per dataset (LOCK dir).
+# An existing non-empty tree is moved aside (bids.prev-"<ts>"), never deleted. One converter at a time per dataset (LOCK dir).
 set -uo pipefail
-R6=<WORK_DIR>
-ROOT=<WORK_DIR>
+R6="${DATA_DIR:-.}"
+ROOT="${DATA_DIR:-.}"
 ID=$1; SNAP=$2; LIM=${3:-0}
 W=$DATA_ROOT T=$W/bids; C=$W/conv
 mkdir -p $W
@@ -13,7 +13,7 @@ mkdir $W/LOCK 2>/dev/null || { say "SKIP locked by $(cat $W/LOCK/owner 2>/dev/nu
 echo "${JOB_NAME:-?} ${RUNNER_SLOT:-} $(date -u +%FT%TZ)" > $W/LOCK/owner
 trap 'mv $W/LOCK $W/LOCK.released-$(date -u +%m%d%H%M%S)-$$ 2>/dev/null' EXIT
 COMMIT=$(cat $SNAP/COMMIT)
-if [ -e $DATA_ROOT ] && ! grep -qx "$(basename $SNAP)" $DATA_ROOT then say "SKIP stale snapshot $(basename $SNAP)"; exit 6; fi
+if [ -e $DATA_ROOT ] && ! grep -qx "$(basename $SNAP)" $DATA_ROOT; then say "SKIP stale snapshot $(basename $SNAP)"; exit 6; fi
 [ -e $W/NEMAR_ID ] && { say "HOLD: NEMAR_ID exists, not reconverting"; exit 4; }
 TS=$(date -u +%m%d%H%M%S)
 [ -d $T ] && { mv $T $W/bids.prev-$TS; say "moved previous tree to bids.prev-$TS"; }

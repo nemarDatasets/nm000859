@@ -1,18 +1,18 @@
 #!/usr/bin/env bash
 # fnirs_deposit.sh = copy of ieeg-nemar-20261005/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (dataset maintainer 4 Nov 21:33 UTC:
 # convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir DATA_ROOT
-# (WID passed to the shared upload wrapper as ../../fnirs-bids-20261104/DATA_ROOT/<ID>), no conversion step (the tree was converted,
+# (WID passed to the shared upload wrapper as ../../fnirs-bids-20261104/DATA_ROOT/"<ID>"), no conversion step (the tree was converted,
 # gated and reviewed before; requires DATA_ROOT and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
 # SNIRF/HDF5 privacy screen (fnirs_bids.privacy with forbidden tokens), dedupe terms from the plan row, VERIFY_OK markers go to
 # DATA_ROOT (not the iEEG lane_events). Chain: re-gate -> dedupe -> live gate pre -> create -> upload_tool S3 upload with sha256
 # read-back -> nemar-cli finish -> live gate post -> verify -> full sha256 read-back -> VERIFY_OK.
 # Never files a publication request, never tags/releases/renames/changes visibility, deletes nothing. DRYRUN=1 stops after dedupe.
-# Usage: fnirs_deposit.sh <ID> <snapdir>   Status: DATA_ROOT (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
+# Usage: fnirs_deposit.sh "<ID>" "<snapdir>"   Status: DATA_ROOT (last line DEP_DONE "<nm>" "<sha>" | DEP_HOLD | DEP_FAIL)
 set -uo pipefail
-ROOT=<WORK_DIR> cd $ROOT
-R6=<WORK_DIR>
+ROOT="${DATA_DIR:-.}" cd $ROOT
+R6="${DATA_DIR:-.}"
 ID=$1; SNAP=$2; WID=../../fnirs-bids-20261104/DATA_ROOT/$ID; W=$DATA_ROOT T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
-# fb 05 Nov 03:15: own scratch dir for upload_tool per slot (slots of one deposit Job share /work; verify batches /DATA_ROOT/mk_vb_<n> collided -> readfail)
+# fb 05 Nov 03:15: own scratch dir for upload_tool per slot (slots of one deposit Job share /work; verify batches /DATA_ROOT/mk_vb_"<n>" collided -> readfail)
 export MK_WORK=/DATA_ROOT/mkw_$ID; mkdir -p $MK_WORK
 [ "$(readlink -f $ROOT/DATA_ROOT/$WID)" = "$(readlink -f $W)" ] || { echo "WID does not resolve to W"; exit 2; }
 PY=$ROOT/env/bin/python; H=$ROOT/harness
@@ -21,7 +21,7 @@ mapfile -t PL < <($PY - "$DATA_ROOT" "$ID" <<'PYP'
 import csv,sys,re
 for r in csv.DictReader(open(sys.argv[1]),delimiter='\t'):
     if r['id']==sys.argv[2]:
-        c=list(csv.DictReader(open('<WORK_DIR>')))
+        c=list(csv.DictReader(open('"<WORK_DIR>"')))
         row=[x for x in c if x['cid']==r['cid']][0]
         doi=row['doi'] if row['doi']!='unknown' else ''
         idp=r['cid'].split(':',1)[-1]
@@ -72,7 +72,7 @@ laneM_setup_home
 export PATH="$HOME/bin:$HOME/bin/bun/bin:$PATH"
 clean(){ grep -v -E "Update available|bun update|Run: bun|^─|───"; }
 # the pod mounts only .../sdp190/curator: group quota 219,902,325,555,200 B (login-node xattr of sdp190, 2026-10-22); curator rbytes = group rbytes
-quota_free(){ $PY -c "import os;g='<WORK_DIR>';b=g+'/curator'
+quota_free(){ $PY -c "import os;g='"<WORK_DIR>"';b=g+'/curator'
 try: q=int(os.getxattr(g,'ceph.quota.max_bytes')); u=int(os.getxattr(g,'ceph.dir.rbytes'))
 except Exception: q=219902325555200; u=int(os.getxattr(b,'ceph.dir.rbytes'))
 print(q-u)"; }
@@ -87,7 +87,7 @@ if [ $RESUME = 0 ]; then
 fi
 NL=$(find $T -path $T/.git -prune -o -type f -links +1 -print | wc -l)
 say "tree multi-link files=$NL (expected 0: fresh conversion)"
-# ---- gate (skipped when work/<ID>/GATE already says OK and is newer than CONVERTED: same tree, gate already passed in this chain)
+# ---- gate (skipped when work/"<ID>"/GATE already says OK and is newer than CONVERTED: same tree, gate already passed in this chain)
 if [ $RESUME = 0 ] && grep -q '^OK' $W/GATE 2>/dev/null && [ $W/GATE -nt $W/CONVERTED ]; then
   say "gate: already OK ($(cut -c1-80 $W/GATE)); tree unchanged since CONVERTED"
 elif [ $RESUME = 0 ]; then
@@ -106,7 +106,7 @@ elif [ $RESUME = 0 ]; then
   $PY $H/dep1023e_matstrscan.py $T > $RG/matstr.log 2>&1
   MS=$(grep -o "DISTINCT [0-9]*" $RG/matstr.log 2>/dev/null | awk '{print $2}'); MS=${MS:-x}; say "matstr: mat_files=$NMAT $(tail -1 $RG/matstr.log | cut -c1-200)"
   RT=$($PY -c "import json;print(json.load(open('$T/code/summary.json'))['rt_all'])" 2>/dev/null)
-  PSNAP=$DATA_ROOT -c "import json;print(json.load(open('$T/code/summary.json'))['converter_commit'])" 2>/dev/null); [ -d "$PSNAP/scripts" ] || PSNAP=$SNAP   # privacy rules of the converter that wrote the tree
+  PSNAP=$(python3 -c "import json;print(json.load(open('$T/code/summary.json'))['converter_commit'])" 2>/dev/null); [ -d "$PSNAP/scripts" ] || PSNAP=$SNAP   # privacy rules of the converter that wrote the tree
   ( cd $PSNAP/scripts && $PY -m fnirs_bids.privacy $T $RG/fnirs_privacy.json --tokens $W/conv/forbidden_tokens.txt ) > $RG/fnirs_privacy.log 2>&1
   FP=$(grep -o "FNIRS_PRIVACY_FINDINGS [0-9]*" $RG/fnirs_privacy.log | awk '{print $2}'); say "fnirs privacy: $(tail -1 $RG/fnirs_privacy.log | cut -c1-200)"
   $PY $DATA_ROOT $T > $RG/datescan.log 2>&1
@@ -122,7 +122,7 @@ say "tree files=$NF bytes=$SZ"
 # ---- duplicate check
 if [ $RESUME = 0 ]; then
 DUP=$D/dupcheck.txt; : > $DUP
-for f in $ROOT/DATA_ROOT/*/NEMAR_ID $ROOT/DATA_ROOT/*/*/NEMAR_ID $DATA_ROOT do dd=$(dirname $f); [ "$dd" = "$W" ] && continue
+for f in $ROOT/DATA_ROOT/*/NEMAR_ID $ROOT/DATA_ROOT/*/*/NEMAR_ID $DATA_ROOT; do dd=$(dirname $f); [ "$dd" = "$W" ] && continue
   for s in "${TERMS[@]:0:3}"; do grep -qs -F "$s" $dd/bids/README $dd/bids/dataset_description.json && echo "WORKDIR_HIT $dd $(cat $f) term=$s" >> $DUP; done; done
 $PY - $D/nemar_api_datasets.json <<'PYX' || true
 import json,sys,time,urllib.request
@@ -158,7 +158,7 @@ FUZZ=$(grep -v -E "^(API_|===)" $DUP | grep -oE "nm0[0-9]{5}" | sort -u | tr '\n
 say "dupcheck fuzzy search ids (names do not contain the terms; not blocking): $FUZZ"
 say "dupcheck: $(grep -o 'API_LIST_N [0-9]*' $DUP) workdir_hits=$(grep -c WORKDIR_HIT $DUP) api='${HITS}' search='${SHITS}' reviewed='${REV}'"
 NLS=$(grep -o 'API_LIST_N [0-9]*' $DUP | awk '{print $2}'); [ "${NLS:-0}" -ge 300 ] || hold "NEMAR API listing failed or short (n=${NLS:-none})"
-# dep1024d(from c): cached PRIVATE inventory (work/dep1023e/privinv: private_inventory.json + dd/<nm>.{json,README}); no GitHub calls
+# dep1024d(from c): cached PRIVATE inventory (work/dep1023e/privinv: private_inventory.json + dd/"<nm>".{json,README}); no GitHub calls
 # dep1025a: + work/dep1025a/privinv_new = dataset_description/README of the 13 private repos created after that cache (nm000601-nm000614, fetched 25 Oct 03:4xZ)
 PIV=$ROOT/DATA_ROOT/dep1023e/privinv
 for s in "${TERMS[@]}"; do grep -l -i -F "$s" $PIV/private_inventory.json $PIV/dd/* $ROOT/DATA_ROOT/dep1025a/privinv_new/* $ROOT/DATA_ROOT/dep1027lit/privinv_new/* $ROOT/DATA_ROOT/dep1027herff/privinv_new/* 2>/dev/null | sed "s#^#PRIVINV_HIT term=$s file=#" >> $DUP; done
@@ -264,13 +264,13 @@ say "anonymous github.com/nemarDatasets/$NM http=$GHA"
 [ "$GHA" = 404 ] || { say "DEP_FAIL anonymous github page http=$GHA"; exit 7; }
 echo "$(date -u +%FT%TZ) $NM head=$HEAD remote_main=$RMAIN annexed=$NA $S3R sha256_readback=$RBV/$NA private=true tags=0 releases=0 publish=none anon_github=404" > $W/VERIFY_OK
 say "DEP_DONE $NM $HEAD"
-EV=$DATA_ROOT mkdir -p $EV
+EV=$DATA_ROOT/events; mkdir -p $EV
 [ -e $EV/$SHORT.VERIFY_OK ] || { echo "$ID $NM $HEAD VERIFY_OK $(date -u +%FT%TZ)" > $EV/$SHORT.VERIFY_OK.tmp && mv $EV/$SHORT.VERIFY_OK.tmp $EV/$SHORT.VERIFY_OK; }
 
 # Additional deposit materials: every NEW deposit also gets sourcedata/ (original release), code/ (conversion
 # code, review, gate), sourcedata/paper/ (OA PDF when the licence allows it) and code/qc/ (unit + channel checks) as version
 # 1.0.1, with all deposit preparation steps (post_deposit_enrich.sh -> qc, paper, enrich_one.sh). NO_ENRICH=1 skips it.
-if [ "${NO_ENRICH:-0}" != 1 ] && [ -s $DATA_ROOT ]; then
-  PE=$(cat $DATA_ROOT
+if [ "${NO_ENRICH:-0}" != 1 ] && [ -s "$DATA_ROOT/enrich/CURRENT_SNAP" ]; then
+  PE=$(cat "$DATA_ROOT/enrich/CURRENT_SNAP")/scripts/fnirs_enrich_bin/post_deposit_enrich.sh
   if [ -e "$PE" ]; then bash "$PE" $ID > $D/post_enrich.log 2>&1; say "post-deposit enrich: $(tail -1 $D/post_enrich.log | cut -c1-240)"; fi
 fi
