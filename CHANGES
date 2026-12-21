@@ -1,3 +1,6 @@
+1.0.24	2026-12-21
+	- Removed residual provenance blocks from BIDS NIRS sidecar JSON files.
+
 1.0.23	2026-12-21
 	- Removed internal pipeline, worker, and private-copy references from code and release documentation; updated generated text and repository code links. Preserved source data and benign paper/header provenance quotes.
 
