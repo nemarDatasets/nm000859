@@ -113,8 +113,8 @@
     {
       "Name": "fnirs_bids converter (conversion pipeline, scripts/fnirs_bids)",
       "Version": "518b640682",
-      "CodeURL": "https://github.com/bruAristimunha/conversion pipeline/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/nemarDatasets/nm000859/tree/main/code/conversion/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [
@@ -168,7 +168,7 @@ sub-16	37	M
 ```
 # A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+Public fNIRS data release converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
