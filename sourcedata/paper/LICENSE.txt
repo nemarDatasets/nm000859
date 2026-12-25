@@ -1,8 +1,0 @@
-Paper metadata extract: A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults
-DOI: https://doi.org/10.1016/j.dib.2024.110260
-Journal / year: Data in Brief 2024
-File: 10.1016_j.dib.2024.110260.txt
-
-This release includes only the plain-text metadata/extract reference named above.
-It is provided under CC-BY-4.0 and the open repository terms applicable to this
-dataset. No non-commercial PDF is present in this release.

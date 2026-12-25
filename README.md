@@ -1,5 +1,7 @@
 # A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Summary
 
 This is a BIDS derivative release of the Mendeley Data record [10.17632/z92nw4n73t](https://doi.org/10.17632/z92nw4n73t), with synchronized fNIRS and EEG recordings for a visual cognitive motivation task. It contains 16 subjects, 0 sessions, and 56 total BIDS recordings: 28 fNIRS SNIRF recordings with 96 channels per recording at 10.0 Hz, plus 28 synchronized EEG EDF recordings with 31 channels per recording at 500.0 Hz.
