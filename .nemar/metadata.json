@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults",
-  "description": "A BIDS derivative release of a simultaneous EEG and functional near-infrared spectroscopy (fNIRS) dataset recorded during a visual cognitive motivation task in 16 healthy adults. It includes 28 fNIRS SNIRF recordings (96 channels, 10 Hz, oxygenated and deoxygenated haemoglobin concentration changes) and 28 synchronized EEG EDF recordings (31 channels, 500 Hz). Event files, participant metadata and QC summaries accompany the data.",
-  "methods_description": "fNIRS was acquired with a Hitachi ETG-7100 system at 10 Hz with 96 channels per recording, synchronized with EEG recorded at 500 Hz with 31 channels. The released haemoglobin concentration values are preserved unchanged, and EDF+ annotations are represented in events.tsv files.",
+  "description": "A simultaneous EEG and functional near-infrared spectroscopy (fNIRS) dataset collected from 16 healthy adults performing a visual cognitive motivation task. It includes 28 synchronized recordings with 31-channel EEG sampled at 500 Hz and 96-channel Hitachi ETG-7100 fNIRS (HbO and HbR concentration changes) sampled at 10 Hz. The data are organized in BIDS format as a derivative of the original Mendeley Data release.",
+  "methods_description": "fNIRS was recorded with a Hitachi ETG-7100 (96 channels, 10 Hz) simultaneously with EEG (31 channels, 500 Hz, EDF format) during a visual cognitive motivation task. The released fNIRS data contain oxygenated and deoxygenated haemoglobin concentration changes, preserved unchanged from the source release. EEG annotations are represented in events.tsv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,7 +27,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "fNIRS"
@@ -35,7 +38,6 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
@@ -101,5 +103,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3921bb905009731383e41e2514eb8fd4f33c7a578eb345ef1a9bb22ac9a86a11"
+  "source_hash": "882db487ce4b89355596277ae12340ea595258b4aa273db93221491631876cb7"
 }
