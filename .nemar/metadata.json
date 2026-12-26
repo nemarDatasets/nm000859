@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults",
-  "description": "This dataset provides simultaneously recorded EEG and fNIRS from 16 healthy adults performing a visual cognitive motivation task, in which participants decided whether they wanted to remember each presented scene. It comprises 28 continuous EEG recordings and 28 SNIRF files holding HbO and HbR changes from a Hitachi ETG-7100. The modalities were acquired together but have separate time origins. The data are organized in BIDS as a derivative of the public Mendeley Data release.",
-  "methods_description": "EEG was acquired with a Nihon Kohden Neurofax EEG-1100 at 500 Hz (31 signals stored per EDF). fNIRS was recorded with a Hitachi ETG-7100 at 10 Hz, giving 96 channels (48 HbO, 48 HbR) with a 0.1 s moving average. Participants performed a visual memory task in which they decided whether they wanted to remember each scene. Original files were converted to BIDS EEG and BIDS-NIRS (SNIRF) formats.",
+  "description": "A simultaneous EEG and fNIRS dataset from 16 healthy adults performing a visual cognitive motivation task in which participants decided whether they wanted to remember each presented scene. It pairs continuous 500 Hz EEG with device-processed 10 Hz fNIRS (HbO and HbR) across 28 runs, converted to BIDS from the public Mendeley Data release. Event markers and synchronization offsets between the two modalities are provided.",
+  "methods_description": "EEG was acquired with a Nihon Kohden Neurofax EEG-1100 at 500 Hz (31 stored signals per EDF). fNIRS was acquired with a Hitachi ETG-7100 at 10 Hz with two probes, yielding 96 channels (48 HbO, 48 HbR) after a 0.1 s moving average. Participants performed a visual memory task deciding whether they wanted to remember each scene.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,18 +27,13 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "simultaneous EEG-fNIRS"
     },
     {
       "term": "motivation"
@@ -47,7 +42,14 @@
       "term": "visual memory"
     },
     {
-      "term": "simultaneous EEG-fNIRS"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -106,5 +108,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "112d30e81a38f268be2e507e3f76d2147249b5e59db6a593d58be8b6ca1fb8c0"
+  "source_hash": "230769e6634e16e6f6658b9b245490b16edb080a38abb1a72365b5e9a2b94648"
 }
