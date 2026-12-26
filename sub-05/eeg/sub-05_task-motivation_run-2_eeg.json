@@ -1,12 +1,12 @@
 {
     "TaskName": "motivation",
-    "Manufacturer": "n/a",
+    "Manufacturer": "Nihon Kohden",
     "PowerLineFrequency": "n/a",
     "SamplingFrequency": 500.0,
     "SoftwareFilters": "n/a",
     "RecordingDuration": 1601.198,
     "RecordingType": "continuous",
-    "EEGReference": "n/a",
+    "EEGReference": "Acquisition reference unspecified. The paper describes average referencing for the separate preprocessed epochs only.",
     "EEGGround": "n/a",
     "EEGPlacementScheme": "10-20 positions given in channels.tsv description (release table Raw_EEG_channel_reference.xls)",
     "EEGChannelCount": 31,
@@ -14,5 +14,6 @@
     "ECGChannelCount": 0,
     "EMGChannelCount": 0,
     "MiscChannelCount": 0,
-    "TriggerChannelCount": 0
+    "TriggerChannelCount": 0,
+    "ManufacturersModelName": "Neurofax EEG-1100"
 }

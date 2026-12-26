@@ -1,1 +1,1 @@
-2026-11-05T17:48:33Z nm000859 head=fe44e9fc9381a70c375a4ba4f9c81c7afc99ff78 remote_main=80b308e0b9a5d2f40b869cbf49a73b15cc8d794e annexed=28 keys=28 exact=28 missing=0 wrong_size=0 sha256_readback=28/28 private=true tags=0 releases=0 publish=none anon_github=404
+Initial fNIRS deposit verification covered 28 annexed recordings.

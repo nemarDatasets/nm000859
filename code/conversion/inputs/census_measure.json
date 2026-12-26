@@ -6,7 +6,6 @@
  "recordings": [
   {
    "format": "generic:csv",
-   "path": "S10_Part2_Probe1_Oxy.csv",
    "size": 4918342,
    "n_samples": 16251,
    "fs": 10.0,
@@ -17,7 +16,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S11_Part1_Probe1_Deoxy.csv",
    "size": 4961763,
    "n_samples": 16214,
    "fs": 10.0,
@@ -28,7 +26,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S05_Part2_Probe2_Deoxy.csv",
    "size": 4918880,
    "n_samples": 16314,
    "fs": 10.0,
@@ -39,7 +36,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S12_Part1_Probe1_Oxy.csv",
    "size": 4981634,
    "n_samples": 16355,
    "fs": 10.0,
@@ -50,7 +46,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S13_Part1_Probe1_Oxy.csv",
    "size": 4898260,
    "n_samples": 16139,
    "fs": 10.0,
@@ -61,7 +56,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S09_Part1_Probe2_Deoxy.csv",
    "size": 4948074,
    "n_samples": 16250,
    "fs": 10.0,
@@ -72,7 +66,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S08_Part2_Probe1_Deoxy.csv",
    "size": 5018267,
    "n_samples": 16250,
    "fs": 10.0,
@@ -83,7 +76,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S01_Part1_Probe2_Oxy.csv",
    "size": 4958648,
    "n_samples": 16313,
    "fs": 10.0,
@@ -94,7 +86,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S08_Part1_Probe1_Deoxy.csv",
    "size": 4978321,
    "n_samples": 16312,
    "fs": 10.0,
@@ -105,7 +96,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S06_Part1_HBA_Probe2_Oxy.csv",
    "size": 5020763,
    "n_samples": 16481,
    "fs": 10.0,
@@ -116,7 +106,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S11_Part2_Probe2_Deoxy.csv",
    "size": 4936629,
    "n_samples": 16257,
    "fs": 10.0,
@@ -127,7 +116,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S04_Probe1_Oxy.csv",
    "size": 9844114,
    "n_samples": 32354,
    "fs": 10.0,
@@ -138,7 +126,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S13_Part2_Probe1_Oxy.csv",
    "size": 4896940,
    "n_samples": 16134,
    "fs": 10.0,
@@ -149,7 +136,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S15_Part1_Probe1_Oxy.csv",
    "size": 5069979,
    "n_samples": 16267,
    "fs": 10.0,
@@ -160,7 +146,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S05_Part1_Probe2_Oxy.csv",
    "size": 5010857,
    "n_samples": 16317,
    "fs": 10.0,
@@ -171,7 +156,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S13_Part1_Probe2_Deoxy.csv",
    "size": 5015627,
    "n_samples": 16194,
    "fs": 10.0,
@@ -182,7 +166,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S08_Part2_Probe2_Oxy.csv",
    "size": 4878422,
    "n_samples": 16304,
    "fs": 10.0,
@@ -193,7 +176,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S14_Part2_Probe1_Oxy.csv",
    "size": 4875337,
    "n_samples": 16176,
    "fs": 10.0,
@@ -204,7 +186,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S08_Part1_Probe1_Oxy.csv",
    "size": 4920787,
    "n_samples": 16183,
    "fs": 10.0,
@@ -215,7 +196,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S10_Part2_Probe2_Oxy.csv",
    "size": 4906335,
    "n_samples": 16211,
    "fs": 10.0,
@@ -226,7 +206,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S16_Part2_Probe2_Deoxy.csv",
    "size": 4910798,
    "n_samples": 16169,
    "fs": 10.0,
@@ -237,7 +216,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S14_Part2_Probe2_Oxy.csv",
    "size": 4870045,
    "n_samples": 16173,
    "fs": 10.0,
@@ -248,7 +226,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S12_Part2_Probe2_Oxy.csv",
    "size": 5049397,
    "n_samples": 16228,
    "fs": 10.0,
@@ -259,7 +236,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S09_Part1_Probe2_Oxy.csv",
    "size": 5006788,
    "n_samples": 16208,
    "fs": 10.0,
@@ -270,7 +246,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S14_Part1_Probe1_Deoxy.csv",
    "size": 5000124,
    "n_samples": 16119,
    "fs": 10.0,
@@ -281,7 +256,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S11_Part1_Probe2_Deoxy.csv",
    "size": 4964059,
    "n_samples": 16179,
    "fs": 10.0,
@@ -292,7 +266,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S13_Part2_Probe1_Deoxy.csv",
    "size": 5023508,
    "n_samples": 16350,
    "fs": 10.0,
@@ -303,7 +276,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S02_Probe1_Deoxy.csv",
    "size": 9780609,
    "n_samples": 32424,
    "fs": 10.0,
@@ -314,7 +286,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S05_Part1_Probe2_Deoxy.csv",
    "size": 4927262,
    "n_samples": 16241,
    "fs": 10.0,
@@ -325,7 +296,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S01_Part1_Probe2_Deoxy.csv",
    "size": 4953833,
    "n_samples": 16309,
    "fs": 10.0,
@@ -336,7 +306,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S15_Part1_Probe2_Oxy.csv",
    "size": 5059367,
    "n_samples": 16240,
    "fs": 10.0,
@@ -347,7 +316,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S01_Part2_Probe1_Oxy.csv",
    "size": 4976695,
    "n_samples": 16174,
    "fs": 10.0,
@@ -358,7 +326,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S01_Part2_Probe1_Deoxy.csv",
    "size": 4996715,
    "n_samples": 16270,
    "fs": 10.0,
@@ -369,7 +336,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S06_Part1_Probe2_Deoxy.csv",
    "size": 4996281,
    "n_samples": 16297,
    "fs": 10.0,
@@ -380,7 +346,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S15_Part2_Probe2_Oxy.csv",
    "size": 4939494,
    "n_samples": 16251,
    "fs": 10.0,
@@ -391,7 +356,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S14_Part1_Probe2_Deoxy.csv",
    "size": 4996750,
    "n_samples": 16119,
    "fs": 10.0,
@@ -402,7 +366,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S12_Part1_Probe2_Deoxy.csv",
    "size": 4917142,
    "n_samples": 16177,
    "fs": 10.0,
@@ -413,7 +376,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S15_Part2_Probe2_Deoxy.csv",
    "size": 4930835,
    "n_samples": 16204,
    "fs": 10.0,
@@ -424,7 +386,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S10_Part1_Probe1_Deoxy.csv",
    "size": 4932274,
    "n_samples": 16221,
    "fs": 10.0,
@@ -435,7 +396,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S15_Part2_Probe1_Deoxy.csv",
    "size": 4963719,
    "n_samples": 16238,
    "fs": 10.0,
@@ -446,7 +406,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S06_Part2_Probe1_Oxy.csv",
    "size": 5007791,
    "n_samples": 16277,
    "fs": 10.0,
@@ -457,7 +416,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S11_Part1_Probe1_Oxy.csv",
    "size": 5022811,
    "n_samples": 16255,
    "fs": 10.0,
@@ -468,7 +426,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S07_Probe2_Deoxy.csv",
    "size": 9905252,
    "n_samples": 32663,
    "fs": 10.0,
@@ -479,7 +436,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S01_Part1_Probe1_Oxy.csv",
    "size": 4954005,
    "n_samples": 16336,
    "fs": 10.0,
@@ -490,7 +446,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S05_Part2_Probe1_Deoxy.csv",
    "size": 4901852,
    "n_samples": 16277,
    "fs": 10.0,
@@ -501,7 +456,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S05_Part1_Probe1_Oxy.csv",
    "size": 4963959,
    "n_samples": 16242,
    "fs": 10.0,
@@ -512,7 +466,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S03_Probe1_Oxy.csv",
    "size": 9885352,
    "n_samples": 32412,
    "fs": 10.0,
@@ -523,7 +476,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S02_Probe1_Oxy.csv",
    "size": 9875652,
    "n_samples": 32443,
    "fs": 10.0,
@@ -534,7 +486,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S16_Part2_Probe1_Deoxy.csv",
    "size": 4935048,
    "n_samples": 16235,
    "fs": 10.0,
@@ -545,7 +496,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S16_Part1_Probe1_Oxy.csv",
    "size": 4954213,
    "n_samples": 16265,
    "fs": 10.0,
@@ -556,7 +506,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S13_Part1_Probe2_Oxy.csv",
    "size": 4892556,
    "n_samples": 16176,
    "fs": 10.0,
@@ -567,7 +516,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S03_Probe1_Deoxy.csv",
    "size": 10022595,
    "n_samples": 32520,
    "fs": 10.0,
@@ -578,7 +526,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S09_Part1_Probe1_Deoxy.csv",
    "size": 4925457,
    "n_samples": 16226,
    "fs": 10.0,
@@ -589,7 +536,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S12_Part1_Probe1_Deoxy.csv",
    "size": 4933503,
    "n_samples": 16170,
    "fs": 10.0,
@@ -600,7 +546,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S09_Part2_Probe1_Oxy.csv",
    "size": 5028773,
    "n_samples": 16176,
    "fs": 10.0,
@@ -611,7 +556,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S08_Part1_Probe2_Oxy.csv",
    "size": 4894284,
    "n_samples": 16144,
    "fs": 10.0,
@@ -622,7 +566,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S10_Part1_Probe2_Oxy.csv",
    "size": 4962990,
    "n_samples": 16312,
    "fs": 10.0,
@@ -633,7 +576,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S16_Part1_Probe1_Deoxy.csv",
    "size": 4964300,
    "n_samples": 16213,
    "fs": 10.0,
@@ -644,7 +586,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S05_Part2_Probe1_Oxy.csv",
    "size": 4994193,
    "n_samples": 16338,
    "fs": 10.0,
@@ -655,7 +596,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S04_Probe2_Deoxy.csv",
    "size": 9870541,
    "n_samples": 32471,
    "fs": 10.0,
@@ -666,7 +606,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S06_Part1_Probe1_Oxy.csv",
    "size": 5021878,
    "n_samples": 16580,
    "fs": 10.0,
@@ -677,7 +616,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S15_Part1_Probe2_Deoxy.csv",
    "size": 4861236,
    "n_samples": 16260,
    "fs": 10.0,
@@ -688,7 +626,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S14_Part2_Probe2_Deoxy.csv",
    "size": 5036978,
    "n_samples": 16324,
    "fs": 10.0,
@@ -699,7 +636,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S14_Part1_Probe2_Oxy.csv",
    "size": 5001488,
    "n_samples": 16358,
    "fs": 10.0,
@@ -710,7 +646,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S06_Part1_Probe1_Deoxy.csv",
    "size": 4924467,
    "n_samples": 16339,
    "fs": 10.0,
@@ -721,7 +656,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S04_Probe2_Oxy.csv",
    "size": 9811315,
    "n_samples": 32267,
    "fs": 10.0,
@@ -732,7 +666,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S09_Part2_Probe2_Deoxy.csv",
    "size": 4924682,
    "n_samples": 16188,
    "fs": 10.0,
@@ -743,7 +676,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S08_Part2_Probe1_Oxy.csv",
    "size": 4906208,
    "n_samples": 16326,
    "fs": 10.0,
@@ -754,7 +686,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S03_Probe2_Oxy.csv",
    "size": 9910551,
    "n_samples": 32466,
    "fs": 10.0,
@@ -765,7 +696,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S02_Probe2_Oxy.csv",
    "size": 9846323,
    "n_samples": 32486,
    "fs": 10.0,
@@ -776,7 +706,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S16_Part2_Probe2_Oxy.csv",
    "size": 4983695,
    "n_samples": 16325,
    "fs": 10.0,
@@ -787,7 +716,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S06_Part2_Probe2_Oxy.csv",
    "size": 4943750,
    "n_samples": 16230,
    "fs": 10.0,
@@ -798,7 +726,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S15_Part1_Probe1_Deoxy.csv",
    "size": 4868837,
    "n_samples": 16231,
    "fs": 10.0,
@@ -809,7 +736,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S11_Part1_Probe2_Oxy.csv",
    "size": 5007141,
    "n_samples": 16276,
    "fs": 10.0,
@@ -820,7 +746,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S16_Part2_Probe1_Oxy.csv",
    "size": 5009322,
    "n_samples": 16333,
    "fs": 10.0,
@@ -831,7 +756,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S11_Part2_Probe1_Deoxy.csv",
    "size": 4915426,
    "n_samples": 16228,
    "fs": 10.0,
@@ -842,7 +766,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S13_Part1_Probe1_Deoxy.csv",
    "size": 5033531,
    "n_samples": 16250,
    "fs": 10.0,
@@ -853,7 +776,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S10_Part1_Probe1_Oxy.csv",
    "size": 4946458,
    "n_samples": 16308,
    "fs": 10.0,
@@ -864,7 +786,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S11_Part2_Probe2_Oxy.csv",
    "size": 5020323,
    "n_samples": 16241,
    "fs": 10.0,
@@ -875,7 +796,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S14_Part2_Probe1_Deoxy.csv",
    "size": 4978501,
    "n_samples": 16309,
    "fs": 10.0,
@@ -886,7 +806,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S12_Part2_Probe1_Oxy.csv",
    "size": 5087353,
    "n_samples": 16265,
    "fs": 10.0,
@@ -897,7 +816,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S12_Part2_Probe2_Deoxy.csv",
    "size": 4997123,
    "n_samples": 16292,
    "fs": 10.0,
@@ -908,7 +826,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S12_Part2_Probe1_Deoxy.csv",
    "size": 4990847,
    "n_samples": 16289,
    "fs": 10.0,
@@ -919,7 +836,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S12_Part1_Probe2_Oxy.csv",
    "size": 4996249,
    "n_samples": 16287,
    "fs": 10.0,
@@ -930,7 +846,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S05_Part1_Probe1_Deoxy.csv",
    "size": 4979647,
    "n_samples": 16189,
    "fs": 10.0,
@@ -941,7 +856,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S10_Part2_Probe2_Deoxy.csv",
    "size": 4984619,
    "n_samples": 16180,
    "fs": 10.0,
@@ -952,7 +866,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S01_Part2_Probe2_Deoxy.csv",
    "size": 5008060,
    "n_samples": 16280,
    "fs": 10.0,
@@ -963,7 +876,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S06_Part2_Probe1_Deoxy.csv",
    "size": 4929291,
    "n_samples": 16303,
    "fs": 10.0,
@@ -974,7 +886,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S01_Part2_Probe2_Oxy.csv",
    "size": 4933980,
    "n_samples": 16143,
    "fs": 10.0,
@@ -985,7 +896,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S10_Part2_Probe1_Deoxy.csv",
    "size": 5000269,
    "n_samples": 16168,
    "fs": 10.0,
@@ -996,7 +906,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S08_Part2_Probe2_Deoxy.csv",
    "size": 5005973,
    "n_samples": 16272,
    "fs": 10.0,
@@ -1007,7 +916,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S05_Part2_Probe2_Oxy.csv",
    "size": 4975463,
    "n_samples": 16384,
    "fs": 10.0,
@@ -1018,7 +926,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S15_Part2_Probe1_Oxy.csv",
    "size": 4945351,
    "n_samples": 16254,
    "fs": 10.0,
@@ -1029,7 +936,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S09_Part2_Probe1_Deoxy.csv",
    "size": 4941730,
    "n_samples": 16183,
    "fs": 10.0,
@@ -1040,7 +946,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S07_Probe1_Deoxy.csv",
    "size": 9915173,
    "n_samples": 32507,
    "fs": 10.0,
@@ -1051,7 +956,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S10_Part1_Probe2_Deoxy.csv",
    "size": 4909255,
    "n_samples": 16232,
    "fs": 10.0,
@@ -1062,7 +966,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S02_Probe2_Deoxy.csv",
    "size": 9801372,
    "n_samples": 32235,
    "fs": 10.0,
@@ -1073,7 +976,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S13_Part2_Probe2_Deoxy.csv",
    "size": 5019688,
    "n_samples": 16292,
    "fs": 10.0,
@@ -1084,7 +986,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S16_Part1_Probe2_Deoxy.csv",
    "size": 4946532,
    "n_samples": 16196,
    "fs": 10.0,
@@ -1095,7 +996,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S16_Part1_Probe2_Oxy.csv",
    "size": 4943785,
    "n_samples": 16235,
    "fs": 10.0,
@@ -1106,7 +1006,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S09_Part2_Probe2_Oxy.csv",
    "size": 4972183,
    "n_samples": 16138,
    "fs": 10.0,
@@ -1117,7 +1016,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S04_Probe1_Deoxy.csv",
    "size": 9880036,
    "n_samples": 32412,
    "fs": 10.0,
@@ -1128,7 +1026,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S13_Part2_Probe2_Oxy.csv",
    "size": 4907381,
    "n_samples": 16117,
    "fs": 10.0,
@@ -1139,7 +1036,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S08_Part1_Probe2_Deoxy.csv",
    "size": 5013163,
    "n_samples": 16331,
    "fs": 10.0,
@@ -1150,7 +1046,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S14_Part1_Probe1_Oxy.csv",
    "size": 5034220,
    "n_samples": 16325,
    "fs": 10.0,
@@ -1161,7 +1056,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S09_Part1_Probe1_Oxy.csv",
    "size": 5022103,
    "n_samples": 16233,
    "fs": 10.0,
@@ -1172,7 +1066,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S07_Probe2_Oxy.csv",
    "size": 9749900,
    "n_samples": 32074,
    "fs": 10.0,
@@ -1183,7 +1076,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S06_Part2_Probe2_Deoxy.csv",
    "size": 4954208,
    "n_samples": 16340,
    "fs": 10.0,
@@ -1194,7 +1086,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S07_Probe1_Oxy.csv",
    "size": 9773972,
    "n_samples": 32132,
    "fs": 10.0,
@@ -1205,7 +1096,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S11_Part2_Probe1_Oxy.csv",
    "size": 5023437,
    "n_samples": 16281,
    "fs": 10.0,
@@ -1216,7 +1106,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S03_Probe2_Deoxy.csv",
    "size": 10034395,
    "n_samples": 32443,
    "fs": 10.0,
@@ -1227,7 +1116,6 @@
   },
   {
    "format": "generic:csv",
-   "path": "S01_Part1_Probe1_Deoxy.csv",
    "size": 4986752,
    "n_samples": 16330,
    "fs": 10.0,

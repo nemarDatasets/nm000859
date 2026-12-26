@@ -10,14 +10,14 @@
     "Phukhachee, Tustanah"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.17632/z92nw4n73t",
-    "https://data.mendeley.com/datasets/z92nw4n73t",
+    "https://doi.org/10.17632/z92nw4n73t.1",
+    "https://data.mendeley.com/datasets/z92nw4n73t/1",
     "https://doi.org/10.1016/j.dib.2024.110260"
   ],
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: Hitachi ETG csv exports."
+      "Description": "Hitachi ETG-7100 exports contain HbO and HbR changes with a 0.1 s moving average. The conversion preserves the exported values."
     },
     {
       "Name": "fNIRS BIDS conversion",
@@ -34,8 +34,8 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.17632/z92nw4n73t",
-      "URL": "https://data.mendeley.com/datasets/z92nw4n73t",
+      "DOI": "10.17632/z92nw4n73t.1",
+      "URL": "https://data.mendeley.com/datasets/z92nw4n73t/1",
       "Version": "1"
     }
   ],
@@ -47,5 +47,5 @@
     "Hitachi Scholarship Foundation",
     "King Mongkut's University of Technology Thonburi"
   ],
-  "Version": "1.0.24"
+  "Version": "1.0.25"
 }

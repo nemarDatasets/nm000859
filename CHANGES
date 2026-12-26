@@ -1,5 +1,11 @@
+1.0.25	2026-12-26
+	- Pin Mendeley Data release 1 and distinguish data and article licenses.
+	- Document EDF placeholders, task parts, EEG hardware, channel rates and fNIRS units.
+	- Remove source filename links and unrelated repository references from conversion notes and code.
+	- Refresh EEG NeuralReport quality checks for all 28 runs.
+
 1.0.24	2026-12-21
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Removed residual provenance blocks from BIDS NIRS sidecar JSON files.
 
 1.0.23	2026-12-21

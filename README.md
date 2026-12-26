@@ -1,46 +1,35 @@
 # A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+This BIDS derivative pairs continuous EEG with device-processed fNIRS from 16 healthy adults performing a visual memory task. The 56 recordings comprise 28 EEG files and 28 fNIRS files. The modalities were acquired together and have separate time origins.
 
-## Summary
+## Source
 
-This is a BIDS derivative release of the Mendeley Data record [10.17632/z92nw4n73t](https://doi.org/10.17632/z92nw4n73t), with synchronized fNIRS and EEG recordings for a visual cognitive motivation task. It contains 16 subjects, 0 sessions, and 56 total BIDS recordings: 28 fNIRS SNIRF recordings with 96 channels per recording at 10.0 Hz, plus 28 synchronized EEG EDF recordings with 31 channels per recording at 500.0 Hz.
+Kaewkamnerdpong, Iramina, Angsuwatanakul and Phukhachee released the data on [Mendeley Data, version 1](https://data.mendeley.com/datasets/z92nw4n73t/1), DOI [10.17632/z92nw4n73t.1](https://doi.org/10.17632/z92nw4n73t.1). The data license is CC-BY-4.0 (see LICENSE). Please cite the release and the [data descriptor by Phukhachee et al. (2024)](https://doi.org/10.1016/j.dib.2024.110260). Article quotations are from that paper and retain its [CC BY-NC 4.0 license](https://creativecommons.org/licenses/by-nc/4.0/).
 
-The dataset is licensed CC-BY-4.0. Please cite the original data release and the associated data descriptor: Phukhachee et al. (2024), [A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults](https://doi.org/10.1016/j.dib.2024.110260).
+## Scope and task
 
-## Contents
+All 16 participants are represented. The conversion uses all 28 continuous EDF files and combines 112 Hitachi CSV exports into 28 SNIRF files, with two probes and two haemoglobin species per run. The original CSV files, 33 MATLAB files including processed epochs, 29 text files, 20 spreadsheets, electrode location file and head diagram are omitted. The channel descriptions incorporate the source electrode mapping. The per-epoch memory outcomes remain available from Mendeley.
 
-- `sub-01/` through `sub-16/`: subject directories. Each has `eeg/` and `nirs/` data, sidecars, channel tables, and event files. There are no session directories.
-- `participants.tsv` and `participants.json`: metadata for all 16 subjects.
-- `task-motivation_events.json`: task event metadata.
-- `derivatives/neuralreport/`: NeuralReport QC summary (`README.md`, `dataset_description.json`, `report.html`, and `summary.json`).
-- `sourcedata/mendeley_z92nw4n73t/`: selected source provenance, manifests, and exclusion records.
-- `sourcedata/paper/10.1016_j.dib.2024.110260.txt`: plain-text metadata/extract reference for the associated paper. No PDF is included.
-- `code/`: conversion, modality, processing, QC, paper-match, review, and tracking materials.
-- `dataset_description.json`, `CHANGES`, and `LICENSE`: root metadata, change history, and the official CC-BY-4.0 license.
+The label `task-motivation` denotes the visual cognitive motivation task. Participants decided whether they wanted to remember each scene. For 12 participants, `run-1` and `run-2` denote successive parts of the task. The other four have one continuous recording per modality without a run label. There are no session directories.
 
-## fNIRS
+In the fNIRS event tables, 1 marks scene onset, 2 marks offset and 3 marks the response. EEG annotations use the common marker `DC trigger 9`. Marker counts differ between modalities. Use the timing comparisons in `code/modalities/eeg_report.json` when aligning runs.
 
-The 28 fNIRS SNIRF recordings contain oxygenated and deoxygenated haemoglobin concentration changes from a Hitachi ETG-7100 at 10.0 Hz. Each recording has 96 channels. The released values are preserved; optical-density or other preprocessing is not inferred here. `code/processing/README` describes the optional processing pipeline.
+## Acquisition and conversion
 
-## EEG
+The Nihon Kohden Neurofax EEG-1100 acquired EEG at 500 Hz. The paper describes 32 electrodes. Each EDF stores 31 EEG signals, labelled by amplifier input. One A26 signal is stored at 250 Hz in one recording. All other signals are stored at 500 Hz. The channel tables give the individual rates and electrode positions. The paper describes average referencing for the separate processed epochs and leaves the acquisition reference unspecified.
 
-The 28 EEG EDF recordings are synchronized to the fNIRS recordings, with one EEG recording corresponding to each fNIRS recording. Each has 31 EEG channels at 500.0 Hz. EDF headers were anonymized while signal bytes were preserved. EDF+ annotations are represented in the corresponding `events.tsv` files. Per-recording synchronization details are in `code/modalities/eeg_report.json`.
+The EEG converter replaces patient text with `X X X X` and recording text with `Startdate X X X X`. It sets the EDF date and time to the same fixed placeholders `01.01.85` and `00.00.00` for every run. These values carry no calendar or between-run timing information.
 
-## Provenance and known limitations
+The Hitachi ETG-7100 sampled at 10 Hz. Each SNIRF file retains 96 channels at 10 Hz, with 48 oxygenated and 48 deoxygenated haemoglobin traces. The device exports specify a 0.1 s moving average. Channel tables give the source unit mM.mm. The magnitude check in `code/qc/README` flags uncertainty about scaling. Values have not been rescaled. Measurement date and time are marked unknown in the SNIRF metadata. Probe coordinates are unavailable in these files and represented by NaN.
 
-Source provenance and file-selection notes are in `sourcedata/README`, with the source license in `sourcedata/LICENCE-source.txt`. The paper extract license note is in `sourcedata/paper/LICENSE.txt`.
+## Ethics
 
-The data descriptor reports 32 EEG electrodes, while the deposited recordings contain 31 signal channels per recording; the deposited data are retained unchanged. Optode positions stored as NaN in the SNIRF probe are documented in the conversion and sidecar metadata.
+Phukhachee et al. report “All experimental procedures were approved by the Experimental Ethics Committee of the Faculty of Information Science and Electrical Engineering, Kyushu University.” They also state “All participants in the experiment of this dataset volunteered, read, and signed written informed consent.”
 
 ## Directory layout
 
-```text
-dataset_description.json  participants.tsv/json  task-motivation_events.json
-README.md  CHANGES  LICENSE  .bidsignore
-sub-01/ ... sub-16/        EEG and fNIRS BIDS recording files
-derivatives/neuralreport/  NeuralReport QC files
-sourcedata/mendeley_z92nw4n73t/  source manifests and provenance
-sourcedata/paper/          plain-text paper extract and license note
-code/                      conversion, processing, QC, review, and provenance code
-```
+- `sub-*/eeg/` and `sub-*/nirs/` contain recordings, JSON sidecars, channel tables and events.
+- `participants.tsv` and `participants.json` describe the cohort. `task-motivation_events.json` describes markers.
+- `code/` contains conversion scripts, historical checks and processing examples.
+- `derivatives/neuralreport/report.html` presents EEG quality checks.
+- `dataset_description.json`, `CHANGES` and `LICENSE` give provenance, revisions and data license terms.

@@ -9,7 +9,7 @@
  "events_note": "Marker codes 1, 2, 3 are the Mark column values of the Hitachi export; see the associated paper (doi:10.1016/j.dib.2024.110260) for their meaning. Per-epoch condition types are in the source files Sxx_type.xlsx.",
  "known_gaps": [
   "The exported Hb data carry the device's 0.1 s moving average (source header).",
-  "Simultaneous EEG (EDF), preprocessed and saccade .mat files and the per-subject Sxx_type.xlsx epoch tables are not converted; they stay in the source release."
+  "EEG is converted separately. Preprocessed and saccade .mat files and the per-subject Sxx_type.xlsx epoch tables are not converted; they stay in the source release."
  ],
  "wavelengths": [
   695,
