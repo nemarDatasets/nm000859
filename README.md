@@ -12,7 +12,7 @@ All 16 participants are represented. The conversion uses all 28 continuous EDF f
 
 The label `task-motivation` denotes the visual cognitive motivation task. Participants decided whether they wanted to remember each scene. For 12 participants, `run-1` and `run-2` denote successive parts of the task. The other four have one continuous recording per modality without a run label. There are no session directories.
 
-In the fNIRS event tables, 1 marks scene onset, 2 marks offset and 3 marks the response. EEG annotations use the common marker `DC trigger 9`. Marker counts differ between modalities. Use the timing comparisons in `code/modalities/eeg_report.json` when aligning runs.
+In the fNIRS event tables, 1 marks scene onset, 2 marks offset and 3 marks the response. EEG annotations use the common marker `DC trigger 9`. The EEG marker alone cannot distinguish these events. Across 28 runs, 11,970 of 12,377 EEG annotations matched an event among the 11,978 fNIRS markers within 0.1 s after estimating a separate offset for each run. Add the run’s `sync.offset_s` in `code/modalities/eeg_report.json` to an EEG onset to estimate its time on the fNIRS clock. The report uses BIDS labels and omits source filenames.
 
 ## Acquisition and conversion
 

@@ -18,7 +18,6 @@
    }
   ]
  },
- "skipped": [],
  "summary": {
   "n": 28,
   "subjects": 16,
@@ -80,13 +79,6 @@
     "resid_ms_max": 75.39,
     "verdict": "shared"
    },
-   "files": [
-    "sub-01_task-motivation_run-1_channels.tsv",
-    "sub-01_task-motivation_run-1_eeg.edf",
-    "sub-01_task-motivation_run-1_eeg.json",
-    "sub-01_task-motivation_run-1_events.json",
-    "sub-01_task-motivation_run-1_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 797750,
    "channel_types": {
@@ -127,13 +119,6 @@
     "resid_ms_max": 76.32,
     "verdict": "shared"
    },
-   "files": [
-    "sub-01_task-motivation_run-2_channels.tsv",
-    "sub-01_task-motivation_run-2_eeg.edf",
-    "sub-01_task-motivation_run-2_eeg.json",
-    "sub-01_task-motivation_run-2_events.json",
-    "sub-01_task-motivation_run-2_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 798200,
    "channel_types": {
@@ -174,13 +159,6 @@
     "resid_ms_max": 79.72,
     "verdict": "shared"
    },
-   "files": [
-    "sub-02_task-motivation_channels.tsv",
-    "sub-02_task-motivation_eeg.edf",
-    "sub-02_task-motivation_eeg.json",
-    "sub-02_task-motivation_events.json",
-    "sub-02_task-motivation_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 1601550,
    "channel_types": {
@@ -221,13 +199,6 @@
     "resid_ms_max": 85.07,
     "verdict": "shared"
    },
-   "files": [
-    "sub-03_task-motivation_channels.tsv",
-    "sub-03_task-motivation_eeg.edf",
-    "sub-03_task-motivation_eeg.json",
-    "sub-03_task-motivation_events.json",
-    "sub-03_task-motivation_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 1594800,
    "channel_types": {
@@ -268,13 +239,6 @@
     "resid_ms_max": 76.93,
     "verdict": "shared"
    },
-   "files": [
-    "sub-04_task-motivation_channels.tsv",
-    "sub-04_task-motivation_eeg.edf",
-    "sub-04_task-motivation_eeg.json",
-    "sub-04_task-motivation_events.json",
-    "sub-04_task-motivation_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 1595600,
    "channel_types": {
@@ -315,13 +279,6 @@
     "resid_ms_max": 70.7,
     "verdict": "shared"
    },
-   "files": [
-    "sub-05_task-motivation_run-1_channels.tsv",
-    "sub-05_task-motivation_run-1_eeg.edf",
-    "sub-05_task-motivation_run-1_eeg.json",
-    "sub-05_task-motivation_run-1_events.json",
-    "sub-05_task-motivation_run-1_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 797050,
    "channel_types": {
@@ -362,13 +319,6 @@
     "resid_ms_max": 77.08,
     "verdict": "shared"
    },
-   "files": [
-    "sub-05_task-motivation_run-2_channels.tsv",
-    "sub-05_task-motivation_run-2_eeg.edf",
-    "sub-05_task-motivation_run-2_eeg.json",
-    "sub-05_task-motivation_run-2_events.json",
-    "sub-05_task-motivation_run-2_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 800600,
    "channel_types": {
@@ -409,13 +359,6 @@
     "resid_ms_max": 74.77,
     "verdict": "shared"
    },
-   "files": [
-    "sub-06_task-motivation_run-1_channels.tsv",
-    "sub-06_task-motivation_run-1_eeg.edf",
-    "sub-06_task-motivation_run-1_eeg.json",
-    "sub-06_task-motivation_run-1_events.json",
-    "sub-06_task-motivation_run-1_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 801800,
    "channel_types": {
@@ -456,13 +399,6 @@
     "resid_ms_max": 75.39,
     "verdict": "shared"
    },
-   "files": [
-    "sub-06_task-motivation_run-2_channels.tsv",
-    "sub-06_task-motivation_run-2_eeg.edf",
-    "sub-06_task-motivation_run-2_eeg.json",
-    "sub-06_task-motivation_run-2_events.json",
-    "sub-06_task-motivation_run-2_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 798650,
    "channel_types": {
@@ -503,13 +439,6 @@
     "resid_ms_max": 85.33,
     "verdict": "shared"
    },
-   "files": [
-    "sub-07_task-motivation_channels.tsv",
-    "sub-07_task-motivation_eeg.edf",
-    "sub-07_task-motivation_eeg.json",
-    "sub-07_task-motivation_events.json",
-    "sub-07_task-motivation_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 1596100,
    "channel_types": {
@@ -550,13 +479,6 @@
     "resid_ms_max": 80.13,
     "verdict": "shared"
    },
-   "files": [
-    "sub-08_task-motivation_run-1_channels.tsv",
-    "sub-08_task-motivation_run-1_eeg.edf",
-    "sub-08_task-motivation_run-1_eeg.json",
-    "sub-08_task-motivation_run-1_events.json",
-    "sub-08_task-motivation_run-1_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 797450,
    "channel_types": {
@@ -597,13 +519,6 @@
     "resid_ms_max": 76.52,
     "verdict": "shared"
    },
-   "files": [
-    "sub-08_task-motivation_run-2_channels.tsv",
-    "sub-08_task-motivation_run-2_eeg.edf",
-    "sub-08_task-motivation_run-2_eeg.json",
-    "sub-08_task-motivation_run-2_events.json",
-    "sub-08_task-motivation_run-2_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 802900,
    "channel_types": {
@@ -644,13 +559,6 @@
     "resid_ms_max": 80.61,
     "verdict": "shared"
    },
-   "files": [
-    "sub-09_task-motivation_run-1_channels.tsv",
-    "sub-09_task-motivation_run-1_eeg.edf",
-    "sub-09_task-motivation_run-1_eeg.json",
-    "sub-09_task-motivation_run-1_events.json",
-    "sub-09_task-motivation_run-1_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 798750,
    "channel_types": {
@@ -691,13 +599,6 @@
     "resid_ms_max": 76.13,
     "verdict": "shared"
    },
-   "files": [
-    "sub-09_task-motivation_run-2_channels.tsv",
-    "sub-09_task-motivation_run-2_eeg.edf",
-    "sub-09_task-motivation_run-2_eeg.json",
-    "sub-09_task-motivation_run-2_events.json",
-    "sub-09_task-motivation_run-2_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 798450,
    "channel_types": {
@@ -738,13 +639,6 @@
     "resid_ms_max": 76.86,
     "verdict": "shared"
    },
-   "files": [
-    "sub-10_task-motivation_run-1_channels.tsv",
-    "sub-10_task-motivation_run-1_eeg.edf",
-    "sub-10_task-motivation_run-1_eeg.json",
-    "sub-10_task-motivation_run-1_events.json",
-    "sub-10_task-motivation_run-1_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 797250,
    "channel_types": {
@@ -785,13 +679,6 @@
     "resid_ms_max": 77.61,
     "verdict": "shared"
    },
-   "files": [
-    "sub-10_task-motivation_run-2_channels.tsv",
-    "sub-10_task-motivation_run-2_eeg.edf",
-    "sub-10_task-motivation_run-2_eeg.json",
-    "sub-10_task-motivation_run-2_events.json",
-    "sub-10_task-motivation_run-2_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 797700,
    "channel_types": {
@@ -832,13 +719,6 @@
     "resid_ms_max": 73.2,
     "verdict": "shared"
    },
-   "files": [
-    "sub-11_task-motivation_run-1_channels.tsv",
-    "sub-11_task-motivation_run-1_eeg.edf",
-    "sub-11_task-motivation_run-1_eeg.json",
-    "sub-11_task-motivation_run-1_events.json",
-    "sub-11_task-motivation_run-1_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 798350,
    "channel_types": {
@@ -879,13 +759,6 @@
     "resid_ms_max": 76.47,
     "verdict": "shared"
    },
-   "files": [
-    "sub-11_task-motivation_run-2_channels.tsv",
-    "sub-11_task-motivation_run-2_eeg.edf",
-    "sub-11_task-motivation_run-2_eeg.json",
-    "sub-11_task-motivation_run-2_events.json",
-    "sub-11_task-motivation_run-2_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 800500,
    "channel_types": {
@@ -926,13 +799,6 @@
     "resid_ms_max": 80.24,
     "verdict": "shared"
    },
-   "files": [
-    "sub-12_task-motivation_run-1_channels.tsv",
-    "sub-12_task-motivation_run-1_eeg.edf",
-    "sub-12_task-motivation_run-1_eeg.json",
-    "sub-12_task-motivation_run-1_events.json",
-    "sub-12_task-motivation_run-1_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 798900,
    "channel_types": {
@@ -973,13 +839,6 @@
     "resid_ms_max": 74.11,
     "verdict": "shared"
    },
-   "files": [
-    "sub-12_task-motivation_run-2_channels.tsv",
-    "sub-12_task-motivation_run-2_eeg.edf",
-    "sub-12_task-motivation_run-2_eeg.json",
-    "sub-12_task-motivation_run-2_events.json",
-    "sub-12_task-motivation_run-2_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 801200,
    "channel_types": {
@@ -1020,13 +879,6 @@
     "resid_ms_max": 78.13,
     "verdict": "shared"
    },
-   "files": [
-    "sub-13_task-motivation_run-1_channels.tsv",
-    "sub-13_task-motivation_run-1_eeg.edf",
-    "sub-13_task-motivation_run-1_eeg.json",
-    "sub-13_task-motivation_run-1_events.json",
-    "sub-13_task-motivation_run-1_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 797950,
    "channel_types": {
@@ -1067,13 +919,6 @@
     "resid_ms_max": 78.68,
     "verdict": "shared"
    },
-   "files": [
-    "sub-13_task-motivation_run-2_channels.tsv",
-    "sub-13_task-motivation_run-2_eeg.edf",
-    "sub-13_task-motivation_run-2_eeg.json",
-    "sub-13_task-motivation_run-2_events.json",
-    "sub-13_task-motivation_run-2_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 799650,
    "channel_types": {
@@ -1114,13 +959,6 @@
     "resid_ms_max": 78.72,
     "verdict": "shared"
    },
-   "files": [
-    "sub-14_task-motivation_run-1_channels.tsv",
-    "sub-14_task-motivation_run-1_eeg.edf",
-    "sub-14_task-motivation_run-1_eeg.json",
-    "sub-14_task-motivation_run-1_events.json",
-    "sub-14_task-motivation_run-1_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 800350,
    "channel_types": {
@@ -1161,13 +999,6 @@
     "resid_ms_max": 75.33,
     "verdict": "shared"
    },
-   "files": [
-    "sub-14_task-motivation_run-2_channels.tsv",
-    "sub-14_task-motivation_run-2_eeg.edf",
-    "sub-14_task-motivation_run-2_eeg.json",
-    "sub-14_task-motivation_run-2_events.json",
-    "sub-14_task-motivation_run-2_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 800100,
    "channel_types": {
@@ -1208,13 +1039,6 @@
     "resid_ms_max": 75.96,
     "verdict": "shared"
    },
-   "files": [
-    "sub-15_task-motivation_run-1_channels.tsv",
-    "sub-15_task-motivation_run-1_eeg.edf",
-    "sub-15_task-motivation_run-1_eeg.json",
-    "sub-15_task-motivation_run-1_events.json",
-    "sub-15_task-motivation_run-1_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 798950,
    "channel_types": {
@@ -1255,13 +1079,6 @@
     "resid_ms_max": 74.09,
     "verdict": "shared"
    },
-   "files": [
-    "sub-15_task-motivation_run-2_channels.tsv",
-    "sub-15_task-motivation_run-2_eeg.edf",
-    "sub-15_task-motivation_run-2_eeg.json",
-    "sub-15_task-motivation_run-2_events.json",
-    "sub-15_task-motivation_run-2_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 798250,
    "channel_types": {
@@ -1302,13 +1119,6 @@
     "resid_ms_max": 75.04,
     "verdict": "shared"
    },
-   "files": [
-    "sub-16_task-motivation_run-1_channels.tsv",
-    "sub-16_task-motivation_run-1_eeg.edf",
-    "sub-16_task-motivation_run-1_eeg.json",
-    "sub-16_task-motivation_run-1_events.json",
-    "sub-16_task-motivation_run-1_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 798100,
    "channel_types": {
@@ -1349,13 +1159,6 @@
     "resid_ms_max": 77.82,
     "verdict": "shared"
    },
-   "files": [
-    "sub-16_task-motivation_run-2_channels.tsv",
-    "sub-16_task-motivation_run-2_eeg.edf",
-    "sub-16_task-motivation_run-2_eeg.json",
-    "sub-16_task-motivation_run-2_events.json",
-    "sub-16_task-motivation_run-2_events.tsv"
-   ],
    "sampling_frequency": 500.0,
    "n_samples": 799650,
    "channel_types": {
@@ -1506,12 +1309,13 @@
    "onsets_equal": true
   }
  ],
- "channel_rates_below_file_rate": {
-  "one recording": [
+ "channel_rates_below_file_rate": [
+  [
    [
     "A26",
     250.0
    ]
   ]
- }
+ ],
+ "skipped_count": 0
 }

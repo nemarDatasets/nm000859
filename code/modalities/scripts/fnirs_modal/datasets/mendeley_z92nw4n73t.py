@@ -2,7 +2,7 @@
 
 Release: S<nn>.edf (subjects recorded in one part) and S<nn>_part<k>.edf (two parts), one EDF per fNIRS run, plus
 S<nn>[_part<k>]_annotations.txt (Annotation, Onset), Location.ced and Raw_EEG_channel_reference.xls.
-Labels: subject code <nn> without leading zeros (the fNIRS config's subject_regex 'S0*(\d+)_') -> deposit label through the deposit's own sourcedata/subject_map.tsv; part <k> -> the
+Labels: subject code <nn> without leading zeros (the fNIRS config's subject_regex 'S0*(\d+)_') -> deposit label through an external mapping supplied at conversion; part <k> -> the
 deposit's run-<k> (the fNIRS conversion took the run from '_Part<k>_' of the Hitachi exports); unsplit -> no run.
 EDF files are copied (mne-bids), header anonymised by the deposit's date policy. The EDF signal labels are amplifier
 inputs (A1..A30, A64); the release table Raw_EEG_channel_reference.xls maps them to 10-20 positions, and Location.ced
@@ -68,7 +68,7 @@ def convert(ctx):
     for f in edfs:
         code, part = RX.match(f).groups()
         if code not in ctx.submap:
-            ctx.report['skipped'].append({'source': f, 'reason': 'subject code not in the deposit subject map'})
+            ctx.report['skipped'].append({'reason': 'subject code not in the deposit subject map'})
             continue
         plan.append((f, ctx.submap[code], part))
     lf = [line_noise(mne.io.read_raw_edf(os.path.join(rel, f), preload=False, verbose=False)) for f, _, _ in plan[:3]]
@@ -94,19 +94,19 @@ def convert(ctx):
             a = read_txt_annotations(txt)
             b = list(zip(raw.annotations.onset, raw.annotations.description))
             same = len(a) == len(b) and all(abs(x[0] - y[0]) < 0.002 for x, y in zip(a, b))
-            ev_cmp.append({'source': f, 'txt': len(a), 'edf': len(b), 'onsets_equal': same,
+            ev_cmp.append({'txt': len(a), 'edf': len(b), 'onsets_equal': same,
                            'labels': sorted({x[1] for x in a}) + sorted({y[1] for y in b})})
-        eeg_item(ctx, raw, sub, TASK, run=part, source=f, copy_of=src, channels_extra=extra,
+        eeg_item(ctx, raw, sub, TASK, run=part, copy_of=src, channels_extra=extra,
                  sidecar={'PowerLineFrequency': line if line else 'n/a', 'EEGReference': 'n/a',
                           'EEGPlacementScheme': '10-20 positions given in channels.tsv description (release table '
                                                 'Raw_EEG_channel_reference.xls)'})
     ctx.report['annotation_txt_vs_edf'] = ev_cmp
-    ctx.report['channel_rates_below_file_rate'] = rates_note
+    ctx.report['channel_rates_below_file_rate'] = list(rates_note.values())
     s = summarise(ctx)
     ctx.report['summary'] = s
     write_deposit_report(ctx, 'EEG', {'annotation_txt_vs_edf': [{k: e[k] for k in ('txt', 'edf', 'onsets_equal')}
                                                                 for e in ev_cmp],
-                                      'channel_rates_below_file_rate': {k: v for k, v in rates_note.items()}})
+                                      'channel_rates_below_file_rate': list(rates_note.values())})
     eq = sum(1 for e in ev_cmp if e['onsets_equal'])
     low = sum(len(v) for v in rates_note.values())
     section = f"""## EEG (added to this copy)

@@ -8,18 +8,15 @@
         "Units": "s"
     },
     "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
+        "Description": "Zero-based sample index at the EEG file sampling rate."
     },
     "value": {
         "Description": "The event code (also known as trigger code or event ID) associated with the event."
     },
     "trial_type": {
-        "Description": "The type, category, or name of the event.",
+        "Description": "EDF annotation label.",
         "Levels": {
-            "1": "stimulus appeared",
-            "2": "stimulus disappeared",
-            "3": "response given",
-            "DC trigger 9": "EEG trigger for every trial event (stimulus on, stimulus off, response)"
+            "DC trigger 9": "Common EEG marker for scene onset, scene offset or response. The marker does not distinguish these events."
         }
     }
 }

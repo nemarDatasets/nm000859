@@ -1,8 +1,7 @@
-# code/modalities
+# EEG conversion and timing checks
 
-Converter used to add the EEG recordings of the original release to this copy (lane modal1108,
-conversion pipeline commit fcf7fc8e53, scripts/fnirs_modal). <modality>_report.json holds the per-recording numbers:
-sampling rate and samples, channel types, units check (median absolute value and offset-free amplitudes in microvolts),
-mains frequency from the spectrum, events, the shared-trigger check against the fNIRS events of the same run, and the
-data-copy check. scripts/fnirs_modal is the converter; datasets/<source id>.py maps the release files to this copy's own
-subject/session/run labels. The campaign paths module (paths.py) and the test suite are not included.
+The historical EEG converter in `scripts/fnirs_modal/` requires the original release, external participant mapping and pipeline configuration. Those inputs are outside this dataset.
+
+In `eeg_report.json`, each item identifies a BIDS run by subject, task and optional run number. The report omits input and output filenames. The reduced-rate channel list groups exceptions by recording without file identifiers.
+
+The timing check pairs EEG and fNIRS markers after estimating one offset per run. In `sync`, `n_a` counts EEG annotations and `n_b` counts fNIRS events. Add `offset_s` to an EEG onset to estimate the corresponding fNIRS time in seconds. The separate linear fit uses `fit_offset_s` and a slope of 1 + `drift_ppm` / 1,000,000. Neither adjustment has been applied to the event tables.

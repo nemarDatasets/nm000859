@@ -169,25 +169,20 @@ def sync_sentence(s):
 
 
 def write_deposit_report(ctx, modality, extra=None):
-    """code/modalities/<modality>_report.json: per-run numbers without checksums or dates (the deposit's text scans);
-    source file names only when the deposit keeps source codes (no forbidden tokens)."""
-    tok = f'{ctx.W}/conv/forbidden_tokens.txt'
-    withhold = os.path.exists(tok) and any(line.strip() for line in open(tok))
+    """Write run statistics without source names, file lists or skip details."""
     items = []
     for i in ctx.report['items']:
         if i['kind'] != modality:
             continue
         d = {k: i.get(k) for k in ('sub', 'ses', 'task', 'run', 'n_events', 'duration_s', 'units', 'sync')}
-        d['files'] = [os.path.basename(f) for f in i['files']]
-        d['source'] = 'withheld (pseudonymised source codes)' if withhold else i.get('source')
         d['sampling_frequency'] = i['source_stats']['sfreq'] if 'source_stats' in i else i.get('sfreq')
         d['n_samples'] = i['source_stats']['n_times'] if 'source_stats' in i else i.get('n_samples')
         d['channel_types'] = i['source_stats']['types'] if 'source_stats' in i else i.get('channel_types')
         d['copy_data_bytes_equal'] = (i.get('copy_check') or {}).get('data_bytes_equal')
         items.append(d)
-    skipped = [{'reason': x['reason']} if withhold else x for x in ctx.report.get('skipped', [])]
+    skipped = len(ctx.report.get('skipped', []))
     rep = {'modality': modality, 'date_policy': ctx.report.get('date_policy', {}).get('policy'),
-           'line_noise_decision': ctx.report.get('line_noise_decision'), 'skipped': skipped,
+           'line_noise_decision': ctx.report.get('line_noise_decision'), 'skipped_count': skipped,
            'summary': ctx.report.get('summary'), 'items': items}
     rep.update(extra or {})
     d = os.path.join(ctx.tree, 'code', 'modalities')
