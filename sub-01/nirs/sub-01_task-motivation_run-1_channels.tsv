@@ -43,8 +43,8 @@ S21_D21 hbo	NIRSCWHBO	S21	D21	n/a	mM.mm	good
 S21_D21 hbr	NIRSCWHBR	S21	D21	n/a	mM.mm	good	
 S22_D22 hbo	NIRSCWHBO	S22	D22	n/a	mM.mm	good	
 S22_D22 hbr	NIRSCWHBR	S22	D22	n/a	mM.mm	good	
-S23_D23 hbo	NIRSCWHBO	S23	D23	n/a	mM.mm	good	
-S23_D23 hbr	NIRSCWHBR	S23	D23	n/a	mM.mm	good	
+S23_D23 hbo	NIRSCWHBO	S23	D23	n/a	mM.mm	bad	partial_flat_signal
+S23_D23 hbr	NIRSCWHBR	S23	D23	n/a	mM.mm	bad	partial_flat_signal
 S24_D24 hbo	NIRSCWHBO	S24	D24	n/a	mM.mm	good	
 S24_D24 hbr	NIRSCWHBR	S24	D24	n/a	mM.mm	good	
 S25_D25 hbo	NIRSCWHBO	S25	D25	n/a	mM.mm	good	

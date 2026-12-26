@@ -87,8 +87,8 @@ S43_D43 hbo	NIRSCWHBO	S43	D43	n/a	mM.mm	good
 S43_D43 hbr	NIRSCWHBR	S43	D43	n/a	mM.mm	good	
 S44_D44 hbo	NIRSCWHBO	S44	D44	n/a	mM.mm	good	
 S44_D44 hbr	NIRSCWHBR	S44	D44	n/a	mM.mm	good	
-S45_D45 hbo	NIRSCWHBO	S45	D45	n/a	mM.mm	good	
-S45_D45 hbr	NIRSCWHBR	S45	D45	n/a	mM.mm	good	
+S45_D45 hbo	NIRSCWHBO	S45	D45	n/a	mM.mm	bad	partial_flat_signal
+S45_D45 hbr	NIRSCWHBR	S45	D45	n/a	mM.mm	bad	partial_flat_signal
 S46_D46 hbo	NIRSCWHBO	S46	D46	n/a	mM.mm	good	
 S46_D46 hbr	NIRSCWHBR	S46	D46	n/a	mM.mm	good	
 S47_D47 hbo	NIRSCWHBO	S47	D47	n/a	mM.mm	good	
