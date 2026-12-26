@@ -1,3 +1,8 @@
+1.0.0	2026-12-26
+  - Start public release numbering for the paired EEG and fNIRS derivative of Mendeley Data release 1.
+  - Use the SPDX CC-BY-4.0 text without a repository notice and clarify the scope of the data license.
+  - Earlier entries below use the original private revision numbers, including the initial NIRS conversion.
+
 1.0.28	2026-12-26
   - Restore omitted release notes and correct the historical paper license and funding entry.
 

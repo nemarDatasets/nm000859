@@ -1,10 +1,10 @@
 # A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults
 
-This BIDS derivative pairs continuous EEG with device-processed fNIRS from 16 healthy adults performing a visual memory task. The 56 recordings comprise 28 EEG files and 28 fNIRS files. The modalities were acquired together and have separate time origins.
+This BIDS derivative pairs continuous EEG with device-processed fNIRS from 16 healthy adults performing a visual memory task. The 56 recordings comprise 28 EEG files and 28 fNIRS files. The modalities were acquired together and have separate time origins. The 14.20 hours of EEG and 14.36 hours of fNIRS cover overlapping periods.
 
 ## Source
 
-Kaewkamnerdpong, Iramina, Angsuwatanakul and Phukhachee released the data on [Mendeley Data, version 1](https://data.mendeley.com/datasets/z92nw4n73t/1), DOI [10.17632/z92nw4n73t.1](https://doi.org/10.17632/z92nw4n73t.1). The data license is CC-BY-4.0 (see LICENSE). Please cite the release and the [data descriptor by Phukhachee et al. (2024)](https://doi.org/10.1016/j.dib.2024.110260). Article quotations are from that paper and retain its [CC BY-NC 4.0 license](https://creativecommons.org/licenses/by-nc/4.0/).
+Kaewkamnerdpong, Iramina, Angsuwatanakul and Phukhachee released the data on [Mendeley Data, version 1](https://data.mendeley.com/datasets/z92nw4n73t/1), DOI [10.17632/z92nw4n73t.1](https://doi.org/10.17632/z92nw4n73t.1). The Mendeley data are licensed under CC-BY-4.0. The LICENSE file contains the [SPDX license text](https://spdx.org/licenses/CC-BY-4.0.html). Please cite the release and the [data descriptor by Phukhachee et al. (2024)](https://doi.org/10.1016/j.dib.2024.110260). Article quotations are from that paper and retain its [CC BY-NC 4.0 license](https://creativecommons.org/licenses/by-nc/4.0/).
 
 ## Scope and task
 
