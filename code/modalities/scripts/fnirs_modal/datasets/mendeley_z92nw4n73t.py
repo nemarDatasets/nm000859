@@ -1,4 +1,4 @@
-"""nm000859 / mendeley_z92nw4n73t (Phukhachee et al., Data in Brief): simultaneous EEG (EDF) during the fNIRS runs.
+r"""nm000859 / mendeley_z92nw4n73t (Phukhachee et al., Data in Brief): simultaneous EEG (EDF) during the fNIRS runs.
 
 Release: S<nn>.edf (subjects recorded in one part) and S<nn>_part<k>.edf (two parts), one EDF per fNIRS run, plus
 S<nn>[_part<k>]_annotations.txt (Annotation, Onset), Location.ced and Raw_EEG_channel_reference.xls.
