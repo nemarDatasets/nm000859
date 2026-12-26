@@ -1,3 +1,6 @@
+1.0.26	2026-12-26
+	- Omit the internal measurement inventory and paper comparison reports. The conversion script now reads an external inventory.
+
 1.0.25	2026-12-26
 	- Pin Mendeley Data release 1 and distinguish data and article licenses.
 	- Document EDF placeholders, task parts, EEG hardware, channel rates and fNIRS units.

@@ -1,4 +1,4 @@
-"""Run fnirs_bids.convert with the bundled inputs and sourcedata/ as the release root."""
+"""Run fnirs_bids.convert with the external release and its local measurement inventory."""
 import argparse, json, os, sys
 ap = argparse.ArgumentParser()
 for k in ('--id', '--source', '--inputs', '--out', '--work', '--config', '--commit'):
@@ -19,7 +19,10 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+if not os.environ.get('MEASUREMENT_JSON'):
+    ap.error('Set MEASUREMENT_JSON to the measurement inventory for your local source files.')
+with open(os.environ['MEASUREMENT_JSON']) as inventory:
+    meas = reroot(json.load(inventory))
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

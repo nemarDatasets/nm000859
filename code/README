@@ -5,4 +5,5 @@ The inputs and review notes omit source filenames and participant mappings.
 The scripts require external source files and original pipeline dependencies.
 The review and QC reports describe earlier conversion steps. The root README
 describes the current files. The processing directory contains optional analysis
-code. The paper_match directory compares the deposit with the article.
+code. To reproduce the conversion, supply a measurement inventory generated
+from the original source files through the MEASUREMENT_JSON environment variable.
