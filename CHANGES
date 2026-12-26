@@ -1,96 +1,98 @@
 1.0.0	2026-12-26
-  - Start public release numbering for the paired EEG and fNIRS derivative of Mendeley Data release 1.
-  - Use the SPDX CC-BY-4.0 text without a repository notice and clarify the scope of the data license.
-  - Earlier entries below use the original private revision numbers, including the initial NIRS conversion.
+  - Start release numbering for the paired EEG and fNIRS derivative of Mendeley Data release 1.
+  - Provide the CC-BY-4.0 legal text without a repository notice and include the SPDX rendering of the same license.
+  - Clarify the data license and overlapping recording durations in the README.
 
-1.0.28	2026-12-26
+Private revision history (original numbering, newest first)
+
+Private revision 1.0.28	2026-12-26
   - Restore omitted release notes and correct the historical paper license and funding entry.
 
-1.0.27	2026-12-26
+Private revision 1.0.27	2026-12-26
   - Exclude source and output filenames from EEG report generation, including sampling rate exceptions.
   - Explain the separate EEG and fNIRS clocks, matched event counts and marker meanings.
 
-1.0.26	2026-12-26
+Private revision 1.0.26	2026-12-26
   - Omit the internal measurement inventory and paper comparison reports. The conversion script now reads an external inventory.
 
-1.0.25	2026-12-26
+Private revision 1.0.25	2026-12-26
   - Pin Mendeley Data release 1 and distinguish data and article licenses.
   - Document EDF placeholders, task parts, EEG hardware, channel rates and fNIRS units.
   - Remove source filename links and unrelated repository references from conversion notes and code.
   - Refresh EEG NeuralReport quality checks for all 28 runs.
 
-1.0.24	2026-12-21
+Private revision 1.0.24	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Removed residual provenance blocks from BIDS NIRS sidecar JSON files.
 
-1.0.23	2026-12-21
+Private revision 1.0.23	2026-12-21
   - Removed internal pipeline, worker, and private-copy references from code and release documentation; updated generated text and repository code links. Preserved source data and benign paper/header provenance quotes.
 
-1.0.22	2026-12-20
+Private revision 1.0.22	2026-12-20
   - Cured repository documentation, source notes, and code text for path and provenance leaks; aligned recording counts and directory documentation; corrected the included paper extract license note; regenerated the official root license.
 
-1.0.21	2026-12-20
+Private revision 1.0.21	2026-12-20
   - Removed custom-preamble root LICENSE file and trivial identity sourcedata/subject_map.tsv; replaced hardcoded local paths in code/ with generic placeholders; renamed README to README.md with Directory layout; republished main from a clean single-commit history (all 28 EEG EDF and 28 fNIRS SNIRF recordings unchanged).
 
-1.0.20	2026-12-15
+Private revision 1.0.20	2026-12-15
   - Updated metadata date.
 
-1.0.19	2026-12-06
+Private revision 1.0.19	2026-12-06
   - Reworded stale title line in CHANGES and removed stale archive sentence in README.
 
-1.0.18	2026-12-02
+Private revision 1.0.18	2026-12-02
   - Omitted 224 redundant original files from sourcedata/ while retaining all 28 de-identified BIDS EEG EDFs and all 28 BIDS fNIRS SNIRF recordings.
 
-1.0.17	2026-12-02
+Private revision 1.0.17	2026-12-02
   - Updated citations and removed four documents or images.
 
-1.0.16	2026-11-29
+Private revision 1.0.16	2026-11-29
   - Aligned titles and reordered the change log.
 
-1.0.15	2026-11-28
+Private revision 1.0.15	2026-11-28
   - Marked unavailable probe coordinates as NaN.
 
-1.0.14	2026-11-28
+Private revision 1.0.14	2026-11-28
   - Classified haemoglobin changes as derivatives.
 
-1.0.13	2026-11-26
+Private revision 1.0.13	2026-11-26
   - Removed a local path from the deposit script.
 
-1.0.12	2026-11-18
+Private revision 1.0.12	2026-11-18
   - Corrected the source redistribution note.
 
-1.0.11	2026-11-18
+Private revision 1.0.11	2026-11-18
   - Added the CC-BY-4.0 license.
 
-1.0.10	2026-11-18
+Private revision 1.0.10	2026-11-18
   - Clarified redistribution terms.
 
-1.0.9	2026-11-17
+Private revision 1.0.9	2026-11-17
   - Corrected the source inventory note.
 
-1.0.8	2026-11-14
+Private revision 1.0.8	2026-11-14
   - Updated code and paper links.
 
-1.0.7	2026-11-14
+Private revision 1.0.7	2026-11-14
   - Anonymized document author fields.
 
-1.0.6	2026-11-13
+Private revision 1.0.6	2026-11-13
   - Removed local paths from comparison notes.
 
-1.0.5	2026-11-11
+Private revision 1.0.5	2026-11-11
   - Added trial_type levels to event descriptions.
 
-1.0.4	2026-11-10
+Private revision 1.0.4	2026-11-10
   - Added funding from DataCite.
 
-1.0.3	2026-11-09
+Private revision 1.0.3	2026-11-09
   - Added ethics, instrument models and paper comparisons.
 
-1.0.2	2026-11-08
+Private revision 1.0.2	2026-11-08
   - Added 28 EEG EDF recordings (16 subjects) from the source release with anonymized EDF headers and events.
 
-1.0.1	2026-11-05
+Private revision 1.0.1	2026-11-05
   - Added sourcedata/ manifest, code/ conversion and QC scripts, and paper PDF (CC BY-NC 4.0).
 
-1.0.0	2026-11-05
+Private revision 1.0.0	2026-11-05
   - Initial BIDS-NIRS conversion of the public source release.
