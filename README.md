@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000859-blue)](https://doi.org/10.82901/nemar.nm000859)
+
 # A simultaneous EEG-fNIRS dataset of the visual cognitive motivation study in healthy adults
 
 This BIDS derivative pairs continuous EEG with device-processed fNIRS from 16 healthy adults performing a visual memory task. The 56 recordings comprise 28 EEG files and 28 fNIRS files. The modalities were acquired together and have separate time origins. The 14.20 hours of EEG and 14.36 hours of fNIRS cover overlapping periods.
